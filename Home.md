@@ -35,7 +35,9 @@ The Shift Registers behave like normal registers: They **store** N-bits of infor
 
 # Shift Right registers (SR)
 
-The **SR register** shifts its value one bit to the **right**. All the flavours have an arrow pointing to the right at the top
+The **SR register** shifts its value one bit to the **right**. All the flavours have an arrow pointing to the right at the top. In this figure the 8 flavours for the **2-bits Shift Right register** are shown:
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-01.png)  
 
 ## System Shift Right Registers (Sys-SR)
 
