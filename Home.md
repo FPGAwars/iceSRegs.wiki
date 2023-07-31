@@ -12,9 +12,8 @@
 
 In this collection you will find **Shift Registers**. Use these blocks in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/)
 
-* TODO: Image
 
-![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/intro-01.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/intro-01.png)  
 
 
 -------
