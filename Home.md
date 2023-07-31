@@ -16,5 +16,26 @@ In this collection you will find **Shift Registers**. Use these blocks in your d
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/intro-01.png)  
 
 
+# Installation in Icestudio  
+
+Find **information about collections** and **how to install** them on this link: [Installing the iceK collection in Icestudio](https://github.com/FPGAwars/iceK/wiki#installation-in-icestudio). It was written for the iceK collection as an example. Use the repo of the iceFF collection instead
+
+### Quick Download:
+
+* Download the **ZIP file** from the latest release (TODO)
+* ...or get the ZIP file with the **latest changes** from the main branch: iceRegs.zip (TODO)
+
+# Shift Registers
+
+The Shift Registers behave like normal registers: They **store** N-bits of information during a **period of time**. The data stored (N bits) can be shifted one bit to the right or to the left. There are many flavours:
+
+* **System Shift Registers** and **standard shift registers** (shift input)
+* **Shift to the right Registers**, **Shift to the left registers** and **Shift to the left/right registers** (l/r input)
+* With or without **load** input
+* with or without **reset input**
+
+TODO:
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-00.png)  
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
