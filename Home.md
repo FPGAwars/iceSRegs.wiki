@@ -6,6 +6,8 @@
 * [Installation in Icestudio](#installation-in-icestudio)  
   * [Quick Downloads](#quick-download)  
 * [Shift Registers](#shift-registers)  
+  * [Shift Right registers SR](#shift-right-registers-sr)  
+
 
 # Introduction
 
