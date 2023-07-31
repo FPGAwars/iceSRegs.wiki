@@ -6,7 +6,7 @@
 * [Introduction](#introduction)  
 * [Installation in Icestudio](#installation-in-icestudio)  
   * [Quick Downloads](#quick-download)  
-* [Registers](#registers)  
+* [Registers](#shift-registers)  
 
 # Introduction
 
