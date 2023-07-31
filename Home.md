@@ -44,14 +44,9 @@ The **SR register** shifts its value one bit to the **right**. All the flavours 
 The **system shift right register** (Sys-SR) shifts its N-bits value one bit to the **right** on **every clock cycle**. Therefore, this component is all the time Shifting to the right, at the system clock frecuency (very fast). The Most significant bit is read from the **si** (serial input) signal
 
 
-
-
 TODO:
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-01.png)
 
-
-TODO:
-![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-00.png)  
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
