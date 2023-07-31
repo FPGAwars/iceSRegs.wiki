@@ -29,10 +29,12 @@ Find **information about collections** and **how to install** them on this link:
 
 The Shift Registers behave like normal registers: They **store** N-bits of information during a **period of time**. The data stored (N bits) can be shifted one bit to the right or to the left. There are many flavours:
 
+* **Shift to the right**, **Shift to the left** and **Shift to the left/right** (l/r input)
 * **System Shift Registers** and **standard shift registers** (shift input)
-* **Shift to the right Registers**, **Shift to the left registers** and **Shift to the left/right registers** (l/r input)
-* With or without **load** input
-* with or without **reset input**
+* With or without **load** input. These register can load a value and shift it to the left or to the right
+* with or without **reset input**. The reset input stores the default/init value
+
+# Shift Right registers
 
 TODO:
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-00.png)  
