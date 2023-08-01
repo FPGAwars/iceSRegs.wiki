@@ -46,7 +46,7 @@ The **system shift right register** (Sys-SR) shifts its N-bits value one bit to 
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-01.png)
 
-The Most significant bit is read from the **si** (serial input) signal
+The Most significant bit (MSb) is read from the **si** (serial input) signal and the Least significant bit (lsb) is output to the **so** pin. The top blue arrow indicates the direction of the shift: to the right
 
 TODO
 
