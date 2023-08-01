@@ -63,5 +63,23 @@ If you just want to use the system shift registers for your projects, it is reco
 TODO
 
 
+### Implementation 1: System DFF in cascade
+
+TODO
+
+### Implementation 2: System register and combinational shift right block
+
+TODO
+
+### Example 1: 2-bits unary counter
+
+TODO
+
+### Example 2: 8-bits unary counter
+
+TODO
+
+
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
