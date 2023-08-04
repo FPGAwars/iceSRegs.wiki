@@ -88,12 +88,18 @@ assign sout = q[0];
 
 The code is generic for an N-bits System shift right register. The only difference is the value of the N parameter and the size of the ports in the Icestudio block
 
+### Implementation 1: System register and combinational shift right block
 
-### Implementation 1: System DFF in cascade
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR block** is implemented from a **2-bits system registers** and a **Combintional Shift right block**
 
-TODO
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-03.png)  
 
-### Implementation 2: System register and combinational shift right block
+More information about these blocks in the following links:
+
+* **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
+* **IceReg** collection: [system registers](https://github.com/FPGAwars/iceRegs/wiki#system-registers)
+
+### Implementation 2: System DFF in cascade
 
 TODO
 
