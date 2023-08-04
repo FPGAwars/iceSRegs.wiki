@@ -11,6 +11,7 @@
       * [Verilog implementation](#verilog-implementation)  
       * [Implementation 1: System register and combination shift block](#implementation-1-system-register-and-combinational-shift-right-block)   
       * [Implementation 2: Syste DFFs in cascade](#implementation-2-system-dff-in-cascade)   
+      * [Example 1: 2-bits unary counter](#example-1-2-bits-unary-counter)  
 
 
 # Introduction
