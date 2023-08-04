@@ -112,9 +112,15 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 The two bits **unary counter** starts with the initial value `00`, then `10` and finally `11`. This value is stable and the counter will not change anymore until the board is reset. This **chronogram** shows the values of the register in all the cycle clocks:
 
-(Cronogram)
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-05.png)
 
-TODO
+This unary counter is very esily implemented using a **2-bits system shift right register** with its `si` input connected to `1`
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-06.png)  
+
+As this is a system register, it counts very fast (at the system clock rate of speed). To check that it is working properly we need to meassure its output using a **data ledoscope**. It captures the register data for 4 clocks. The current sample is shown on the LEDs. Using the `sw1` button the next sample is shown
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-07.png)  
 
 ### Example 2: 8-bits unary counter
 
