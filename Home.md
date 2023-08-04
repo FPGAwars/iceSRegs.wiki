@@ -60,7 +60,33 @@ If you just want to use the system shift registers for your projects, it is reco
 
 ### Verilog implementation
 
-TODO
+This is the verilog implementation of the 2-bits Sys-SR block
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-02.png)
+
+The verilog code is shown below:
+
+```verilog
+//-- Generic Shift Right
+//-- System register
+//-- Number of bits
+localparam N = 2;
+
+//-- Initial value
+reg [N-1:0] q = INI;
+
+always @(posedge clk)
+begin
+  //-- Shift to the right
+  q <= {sin,q[N-1]};
+end
+
+//-- Serial out: 
+//-- It is the least significant bit
+assign sout = q[0];
+```
+
+The code is generic for an N-bits System shift right register. The only difference is the value of the N parameter and the size of the ports in the Icestudio block
 
 
 ### Implementation 1: System DFF in cascade
