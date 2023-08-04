@@ -110,6 +110,10 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 ### Example 1: 2-bits unary counter
 
+The two bits **unary counter** starts with the initial value `00`, then `10` and finally `11`. This value is stable and the counter will not change anymore until the board is reset. This **chronogram** shows the values of the register in all the cycle clocks:
+
+(Cronogram)
+
 TODO
 
 ### Example 2: 8-bits unary counter
