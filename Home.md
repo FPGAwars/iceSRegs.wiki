@@ -125,6 +125,10 @@ As this is a system register, it counts very fast (at the system clock rate of s
 
 ### Example 2: 8-bits unary counter
 
+Implementation of an 8-bits binary counter that counts from 1 (10000000) to 8 (11111111). This is the cronogram:
+
+
+
 TODO
 
 
