@@ -5,7 +5,7 @@
 * [Introduction](#introduction)  
 * [Installation in Icestudio](#installation-in-icestudio)  
   * [Quick Downloads](#quick-download)  
-* [Shift registers]()
+* [Shift registers](#shift-registers)
 * [Shift Right registers SR](#shift-right-registers-sr)  
   * [System Shift right registers](#system-shift-right-registers-sys-sr)  
     * [Verilog implementation](#verilog-implementation)  
