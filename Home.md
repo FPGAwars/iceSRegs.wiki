@@ -140,6 +140,8 @@ The register output is connected to an 8-bits data-Osciloscope. Only 8 samples a
 
 ## System Shift Right Registers with reset (Sys-SR-rst)  
 
+The **System Shift Right register** with **reset** (Sys-SR-rst) works exactly the same as the Sys-SR: it shifts the register value one bit to the right on every clock cycle. But it includes the `rst` input for setting the register to its initial value (The one set in their Init top parameter)
+
 TODO
 
 
