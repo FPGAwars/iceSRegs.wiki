@@ -127,6 +127,15 @@ As this is a system register, it counts very fast (at the system clock rate of s
 
 Implementation of an 8-bits binary counter that counts from 1 (10000000) to 8 (11111111). This is the cronogram:
 
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-08.png)
+
+This is the circuit. It is implemented using an 8-bits System shift right register with an initial value 0f 0x80 (10000000 in binary):
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-09.png)  
+
+The register output is connected to an 8-bits data-Osciloscope. Only 8 samples are taken. Using the button SW1 the register values captured are displayed on the LEDs. This is the complete example:
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-10.png)  
 
 
 TODO
