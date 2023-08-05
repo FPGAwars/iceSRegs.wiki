@@ -13,6 +13,7 @@
       * [Implementation 2: Syste DFFs in cascade](#implementation-2-system-dff-in-cascade)   
       * [Example 1: 2-bits unary counter](#example-1-2-bits-unary-counter)  
       * [Example 2: 8-bits unary counter](#example-2-8-bits-unary-counter)  
+    * [System Shift right registers with reset](#system-shift-right-registers-with-reset-sys-sr-rst)  
 
 
 # Introduction
