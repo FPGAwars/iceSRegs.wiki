@@ -137,6 +137,7 @@ The register output is connected to an 8-bits data-Osciloscope. Only 8 samples a
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-10.png)  
 
+## System Shift Right Registers with reset (Sys-SR-rst)  
 
 TODO
 
