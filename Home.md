@@ -144,7 +144,20 @@ The **System Shift Right register** with **reset** (Sys-SR-rst) works exactly th
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-01.png)  
 
+### Verilog implementation
+
+This is the verilog implementation of the 2-bits Sys-SR-rst block
+
 TODO
+
+![]()
+
+The verilog code is shown below:
+
+```verilog
+```
+
+
 
 
 
