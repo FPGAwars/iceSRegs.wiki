@@ -158,7 +158,14 @@ The verilog code is shown below:
 ```verilog
 ```
 
+### Implementation 1
+TODO
 
+### Implementation 2
+
+TODO
+
+### Example 3: 2-bits Module 3 unary counter
 
 
 
