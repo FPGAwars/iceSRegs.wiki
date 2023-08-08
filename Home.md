@@ -149,14 +149,37 @@ The **System Shift Right register** with **reset** (Sys-SR-rst) works exactly th
 
 This is the verilog implementation of the 2-bits Sys-SR-rst block
 
-TODO
-
-![]()
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-02.png)
 
 The verilog code is shown below:
 
 ```verilog
+//-- Generic Shift Right
+//-- System register with reset
+//-- Number of bits
+localparam N = 2;
+
+//-- Initial value
+reg [N-1:0] q = INI;
+
+always @(posedge clk)
+begin
+
+  //-- Reset
+  if (rst==1)
+    //-- Capture initial value
+    q <= INI;  
+  else
+    //-- Shift to the right
+    q <= {sin,q[N-1]};
+end
+
+//-- Serial out: 
+//-- It is the least significant bit
+assign sout = q[0];
 ```
+
+The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value (and no shift is performed). It will only shift to the right if `reset` is `0` 
 
 ### Implementation 1
 TODO
