@@ -227,5 +227,17 @@ The **System Shift Right register** with **load** (Sys-SR-ld) works exactly the 
 TODO
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-01.png) 
 
+### Verilog implementation
+
+### Implementation 1
+
+### Implementation 2
+
+### Example 4: Paralell to serial
+
+### Example 5: Serial to paralell
+
+TODO
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
