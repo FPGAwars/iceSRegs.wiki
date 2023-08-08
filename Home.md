@@ -15,6 +15,7 @@
     * [Example 2: 8-bits unary counter](#example-2-8-bits-unary-counter)  
   * [System Shift right registers with reset (Sys-SR-rst)](#system-shift-right-registers-with-reset-sys-sr-rst)  
     * [Verilog Implementation](#verilog-implementation-1)  
+    * [Implementation 1](#implementation-1)  
 
 
 # Introduction
