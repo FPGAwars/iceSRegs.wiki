@@ -205,17 +205,19 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 Implementation of an 2-bits unary counter that counts from 0 (00) to 3 (11) and then start it again. This is the cronogram:
 
-TODO
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-05.png)
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-08.png)
+When the reset signal is set, the counter load its initial `00` value
 
 This is the circuit. It is implemented using an 2-bits System shift right register with reset. The initial value is `00`
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-09.png)  
 
+The register's least significant bit is used as the `reset` signal. When the register get the `11` value, the reset is active and it will load `00` in the next clock cycle, starting the count again
+
 The register output is connected to an 8-bits data-Osciloscope. Only 8 samples are taken. Using the button SW1 the register values captured are displayed on the LEDs. This is the complete example:
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-10.png)  
+![]()  
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
