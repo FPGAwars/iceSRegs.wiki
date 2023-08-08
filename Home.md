@@ -182,7 +182,15 @@ assign sout = q[0];
 The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value (and no shift is performed). It will only shift to the right if `reset` is `0` 
 
 ### Implementation 1
-TODO
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented from a **2-bits system registers with reset** and a **Combintional Shift right block**
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-03.png)  
+
+More information about these blocks in the following links:
+
+* **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
+* **IceReg** collection: [system registers](https://github.com/FPGAwars/iceRegs/wiki#system-registers)
 
 ### Implementation 2
 
