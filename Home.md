@@ -17,6 +17,7 @@
     * [Verilog Implementation](#verilog-implementation-1)  
     * [Implementation 1](#implementation-1)  
     * [Implementation 2](#implementation-2)  
+    * [Example 3: 2-bits module 3 Unary counter](#example-3-2-bits-module-3-unary-counter)  
 
 
 # Introduction
