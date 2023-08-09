@@ -226,6 +226,8 @@ The **System Shift Right register** with **load** (Sys-SR-ld) works exactly the 
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-01.png) 
 
+The `load` signal has the highest priority. When it is active (1), the register does not perform the shifting. The shifting is done on every clock cycle only done when `load` is NOT active (0)
+
 ### Verilog implementation
 
 ### Implementation 1
