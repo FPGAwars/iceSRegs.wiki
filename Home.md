@@ -222,7 +222,7 @@ The register output is connected to an 8-bits data-Osciloscope. Only 8 samples a
 
 ## System Shift Right Registers with load (Sys-SR-ld)  
 
-The **System Shift Right register** with **load** (Sys-SR-ld) works exactly the same as the Sys-SR: it shifts the register value one bit to the right on every clock cycle. But it includes the `load` input for loading the external value located in its data (`d`) input
+The **System Shift Right register** with **load** (Sys-SR-ld) works exactly the same as the Sys-SR: it shifts the register value one bit to the right on every clock cycle. But it includes the `load` input for loading the external value located in its data input (`d`)
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-01.png) 
 
