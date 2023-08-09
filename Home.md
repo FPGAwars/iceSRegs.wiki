@@ -22,6 +22,7 @@
     * [Verilog implementation](#verilog-implementation-2)  
     * [Implementation 1](#implementation-1-1)  
     * [Implementation 2](#implementation-2-1)  
+    * [Example 4: Paralell to serial](#example-4-paralell-to-serial)  
 
 
 # Introduction
