@@ -20,6 +20,7 @@
     * [Example 3: 2-bits module 3 Unary counter](#example-3-2-bits-module-3-unary-counter)  
   * [System Shift Right with load (Sys-SR-ld)](#system-shift-right-registers-with-load-sys-sr-ld)  
     * [Verilog implementation](#verilog-implementation-2)  
+    * [Implementation 1](#implementation-1-1)  
 
 
 # Introduction
