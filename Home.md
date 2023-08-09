@@ -21,6 +21,7 @@
   * [System Shift Right with load (Sys-SR-ld)](#system-shift-right-registers-with-load-sys-sr-ld)  
     * [Verilog implementation](#verilog-implementation-2)  
     * [Implementation 1](#implementation-1-1)  
+    * [Implementation 2](#implementation-2-1)  
 
 
 # Introduction
