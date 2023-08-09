@@ -294,6 +294,12 @@ This implementation is **equivalent** to the other two previous implementations
 
 ### Example 4: Paralell to serial
 
+A typical application of the shift registers is convert a number of N-bits (N bits in paralell) to serial. It is used for implementing **Synchronous/asyncronous serial transmitters** (Serial port, I2C bus, SPI...)
+
+In this example, two 3-bit values are converted into to serial by sifthing to the right. The first value is loaded on cycle 1 and the next on cycle 4. The evolution of the register data and its `load` signal is shown on the following chronogram. The values converted to serial are `101` and `111`:
+
+(TODO)
+
 ### Example 5: Serial to paralell
 
 TODO
