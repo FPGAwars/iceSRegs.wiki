@@ -321,5 +321,9 @@ As always, the register output is connected to an 8-bits data-Osciloscope. Only 
 
 TODO
 
+### Example 6: Serial addition
+
+TODO
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
