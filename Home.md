@@ -231,6 +231,41 @@ The `load` signal has the highest priority. When it is active (1), the register 
 
 ### Verilog implementation
 
+This is the verilog implementation of the 3-bits Sys-SR-ld block
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-02.png)  
+
+
+The verilog code is shown below:
+
+```verilog
+//-- Generic Shift Right
+//-- System register with reset
+//-- Number of bits
+localparam N = 3;
+
+//-- Initial value
+reg [N-1:0] q = INI;
+
+always @(posedge clk)
+begin
+
+  //-- Load
+  if (load == 1'b1)
+    //-- Capture the value
+    q <= d;  
+  else
+    //-- Shift to the right
+    q <= {sin,q[N-1:1]};
+end
+
+//-- Serial out: 
+//-- It is the least significant bit
+assign sout = q[0];
+``` 
+
+It can be seen that `load` has the highest priority: it is the first condition checked. If not active, then the shifting is performed
+
 ### Implementation 1
 
 ### Implementation 2
