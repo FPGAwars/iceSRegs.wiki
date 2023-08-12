@@ -319,6 +319,10 @@ As always, the register output is connected to an 8-bits data-Osciloscope. Only 
 
 ### Example 5: Serial to paralell
 
+Shif registers can be used to perform the opposite operation: conversion from serial to paralell. It allows us to implement serial receivers. The bits enter to the register one at a time, and the result is shown in paralell
+
+In this example the 3-bit values `101` (value 1) and `111` (value 2) are sent serially to a receiver register that convert them to paralell. The values are stored in two different registers: Reg1 and Reg2 that display the values 1 and 2 respectivelly on the LEDs
+
 TODO
 
 ### Example 6: Serial addition
