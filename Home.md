@@ -349,7 +349,11 @@ As always, the RX register output is connected to an 8-bits data-Osciloscope. On
 
 ### Example 6: Serial addition
 
+Another typicall aplication of the shift registers is perform **arithmetics operations one bit at a time** (serially). It saves resources, but takes longer to execute
+
 TODO
+
+## System Shift Right Registers with load and reset (Sys-SR-ld-rst)  
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
