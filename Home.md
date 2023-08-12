@@ -349,11 +349,28 @@ As always, the RX register output is connected to an 8-bits data-Osciloscope. On
 
 ### Example 6: Serial addition
 
-Another typicall aplication of the shift registers is perform **arithmetics operations one bit at a time** (serially). It saves resources, but takes longer to execute
+Another typicall aplication of the shift registers is to perform **arithmetics operations one bit at a time** (serially). It saves resources, but takes longer to execute
 
-TODO
+In this example the addition of the numbers 5 and 7 is done using a full adder. The bits of the two numbers are sifthed to the full adder. The carry of the previous operation is stored in a system DFF
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-14.png)  
+
+
+The rest of the circuit is quite similar to the example 5. The output of the adder is sent serially to a system shift right register converting to a paralell value that is then capture by a another system registers, and the number displayed on the leds
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-15.png)  
+
+The **controller** generates the `load` signal on cycle 4:
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-16.png)  
+
+This is the complete example:
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-17.png)  
 
 ## System Shift Right Registers with load and reset (Sys-SR-ld-rst)  
+
+TODO
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
