@@ -25,7 +25,7 @@
     * [Example 4: Paralell to serial](#example-4-paralell-to-serial)  
     * [Example 5: Serial to paralell](#example-5-serial-to-paralell)  
     * [Example 6: Serial addition](#example-6-serial-addition)  
-  * [System Shift Right with load and reset](#system-shift-right-registers-with-load-and-reset-sys-sr-ld-rst)  
+  * [System Shift Right with load and reset (Sys-SR-ld-rst)](#system-shift-right-registers-with-load-and-reset-sys-sr-ld-rst)  
 
 
 # Introduction
