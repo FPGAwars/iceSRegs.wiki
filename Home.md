@@ -24,6 +24,7 @@
     * [Implementation 2](#implementation-2-1)  
     * [Example 4: Paralell to serial](#example-4-paralell-to-serial)  
     * [Example 5: Serial to paralell](#example-5-serial-to-paralell)  
+    * [Example 6: Serial addition](#example-6-serial-addition)  
 
 
 # Introduction
