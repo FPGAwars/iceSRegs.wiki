@@ -319,11 +319,32 @@ As always, the register output is connected to an 8-bits data-Osciloscope. Only 
 
 ### Example 5: Serial to paralell
 
-Shif registers can be used to perform the opposite operation: conversion from serial to paralell. It allows us to implement serial receivers. The bits enter to the register one at a time, and the result is shown in paralell
+Shif registers can be used to perform the opposite operation: conversion from serial to paralell. It allows us to implement **serial receivers**. The bits enter to the register one at a time, and the result is shown in paralell
 
 In this example the 3-bit values `101` (value 1) and `111` (value 2) are sent serially to a receiver register that convert them to paralell. The values are stored in two different registers: Reg1 and Reg2 that display the values 1 and 2 respectivelly on the LEDs
 
-TODO
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-09.png)  
+
+Initially the rx register has the value 000. It receives the serial bits. On cycle 3 the first value (`101`) has been received and it is stored in register 1. On cycle 6 the second value (`111`) is received and stored in register 2
+
+The serial transmisión is performed by two 3-bit system shift right registers in cascade, initialized with the values 1 and 2. These two registers are equivalent to one 6-bit system shift right register
+
+The serial bits enter into a **3-bits system shift right register with load** though its serial input (`si`). As the load input is not used, , this register is equivalent to a system shift right register
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-10.png)  
+
+This circuit is divided into two main parts: the datapath and the controller. The **Datapath** contains the transmitter and the receiver, as well as the register 1 and 2 that stored the received values: value 1 and value 2. These registers are loaded when the signals cycle3 and cycle6 are activated by the controller
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-11.png)  
+
+This controller is implemented using a 7-bit System shift right register initialized with the value `1000_000`. Its bit 3 is the signal `cycle3` that controlls when the register 1 is loaded (on cycle 3) and the bit 0 (`cycle6`) controlls when the register 2 is loaded
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-12.png)
+
+As always, the RX register output is connected to an 8-bits data-Osciloscope. Only 8 samples are taken. Using the button SW1 the register values captured are displayed on the LEDs. This is the complete example:
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-13.png)
+
 
 ### Example 6: Serial addition
 
