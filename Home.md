@@ -373,5 +373,7 @@ This is the complete example:
 
 TODO
 
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-rst-01.png)  
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
