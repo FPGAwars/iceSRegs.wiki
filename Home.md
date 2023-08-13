@@ -423,8 +423,9 @@ It can be seen that `reset` has the highest priority: it is the first condition 
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-ld-rst block** is implemented from a **2-bits system registers with reset** a **Combintional Shift right block** and a 2-bits **2-1 Mux**
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-03.png)
-system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: eigher the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-rst-03.png)  
+
+The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: eigher the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
 
 More information about these blocks in the following links:
 
