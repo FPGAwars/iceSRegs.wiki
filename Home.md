@@ -28,6 +28,7 @@
   * [System Shift Right with load and reset (Sys-SR-ld-rst)](#system-shift-right-registers-with-load-and-reset-sys-sr-ld-rst)  
     * [Verilog Implementation](#verilog-implementation-3)  
     * [Implementation 1](#implementation-1-2)  
+    * [Implementation 2](#implementation-2-2)  
 
 
 # Introduction
