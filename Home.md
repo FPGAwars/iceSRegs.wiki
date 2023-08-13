@@ -444,5 +444,9 @@ The `load` and `reset` signals are connected directly to the `load` and `reset` 
 
 This implementation is **equivalent** to the other two previous implementations
 
+## Shift Right Register (SR)
+
+TODO  
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
