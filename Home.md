@@ -29,6 +29,7 @@
     * [Verilog Implementation](#verilog-implementation-3)  
     * [Implementation 1](#implementation-1-2)  
     * [Implementation 2](#implementation-2-2)  
+  * [Standard Shift right register (SR)](#shift-right-register-sr)  
 
 
 # Introduction
@@ -444,7 +445,7 @@ The `load` and `reset` signals are connected directly to the `load` and `reset` 
 
 This implementation is **equivalent** to the other two previous implementations
 
-## Shift Right Register (SR)
+## Standard Shift Right Register (SR)
 
 TODO  
 
