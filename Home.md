@@ -371,9 +371,51 @@ This is the complete example:
 
 ## System Shift Right Registers with load and reset (Sys-SR-ld-rst)  
 
-TODO
+The **System Shift Right register** with **load** and **reset** (Sys-SR-ld-rst) works exactly the same as the Sys-SR-ld: it shifts the register value one bit to the right on every clock cycle, and it loads the external values. In addition, it includes the **reset** input that set the register to its initial value 
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-rst-01.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-01.png) 
+
+The `reset` signal has the **highest priority**. Then the `load` signal and finally the shifting. The shifting is done on every clock cycle only done when `load` and `rst` are NOT active (0)
+
+### Verilog implementation
+
+This is the verilog implementation of the 3-bits Sys-SR-ld-rst block
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-rst-02.png)  
+
+
+The verilog code is shown below:
+
+```verilog
+Number of bits
+localparam N = 3;
+
+//-- Initial value
+reg [N-1:0] q = INI;
+
+always @(posedge clk)
+begin
+
+  //-- reset
+  if (rst==1)
+    q <= INI;
+
+  else 
+    //-- Load
+    if (load==1)
+      //-- Capture the value
+      q <= d;  
+    else
+      //-- Shift to the right
+      q <= {sin,q[N-1:1]};
+end
+
+//-- Serial out: 
+//-- It is the least significant bit
+assign sout = q[0];
+``` 
+
+It can be seen that `reset` has the highest priority: it is the first condition checked. If not active, then the `load` is checked. And finally, the shifting is performed
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
