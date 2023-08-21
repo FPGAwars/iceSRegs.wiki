@@ -451,19 +451,24 @@ The **standard shift right register** (SR) or simply **shift right register** sh
 
 As the shifting is controlled by the `shift` input, it allows us to shift the data at any rate of speed less than (or equal to) the system clock. Therefore these are the shift registers used for implementing serial transmiter/receivers with configurable speed
 
-TODO
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-01.png)
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-02.png)
 
 The Most significant bit (MSb) is read from the **si** (serial input) signal and the Least significant bit (lsb) is output to the **so** pin. The top blue arrow indicates the direction of the shift: to the right
 
-An N-bits system right register is implemented by connecting **N flip-flops in cascade**.  If we want to implement for example an 8-bit shift register to the right in Icestudio, we need to place 8 system flip-flops in a row and connect the output of one flip-flop to the input of the next one. This operation is very simple and easy but **it does not scale well**. If we want to expand it to a 32-bit shift register, for example, we need to add and connect 24 more flip-flops... it is time consuming
+### Verilog implementation
 
-That is the reason why **the main implementation** of these register is done in **verilog**. But for shift registers with few bits you will find two more equivalent implementations using Icestudio blocks:
+This is the verilog implementation of the 2-bits SR block
 
-* **Implementation 1**: It uses system registers (sys-regs) and a combinational shift to the right block
-* **Implementation 2**: It uses system flip-flops (sys-DFF) connected in cascade
+TODO
 
-If you just want to use the system shift registers for your projects, it is recommended the verilog implementation (the default). For education purposes you can study and modify the other implementation (block implementations)
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-rst-02.png)  
+
+
+The verilog code is shown below:
+
+```verilog
+```
+
 
 TODO
 * Example SR: Manual unary counter
