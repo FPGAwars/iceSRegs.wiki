@@ -587,10 +587,11 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 Example of an unary counter that counts from 0 to `1111` (4) and start it again from 0. The counter is increased every second
 
-TODO
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-rst-05.png)  
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-06.png)  
+The `reset` input allow us to implement repetitive behaviours
 
+## Standard Shift Right Register with load (SR-ld)  
 
 TODO
 * Example 9: Example SR-ld: serial transmitter (automatic)
