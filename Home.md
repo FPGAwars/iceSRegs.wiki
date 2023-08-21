@@ -512,9 +512,9 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 ### Example 7: 4-bits Manual unary counter 
 
 TODO
-* Example 7: SR-rst: Automatica unary counter
-* Example SR-ld: serial transmitter (automatic)
-* Example SR-ld: Serial transitter/receiver
+* Example 8: SR-rst: Automatica unary counter
+* Example 9: Example SR-ld: serial transmitter (automatic)
+* Example 10: Example SR-ld: Serial transitter/receiver
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
