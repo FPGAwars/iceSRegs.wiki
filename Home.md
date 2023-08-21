@@ -518,6 +518,8 @@ Example of an unary counter that counts from 0 to `1111` (4). The counter is inc
 
 ## Standard Shift Right Register with reset (SR-rst)
 
+The **Shift Right register** with **reset** (SR-rst) works exactly the same as the SR: it shifts the register value one bit to the right when the `shift` input is 1. But it includes the `rst` input for setting the register to its initial value (The one set in their Init top parameter)
+
 TODO
 * Example 8: SR-rst: Automatica unary counter
 * Example 9: Example SR-ld: serial transmitter (automatic)
