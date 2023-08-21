@@ -494,9 +494,7 @@ assign sout = q[0];
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR block** is implemented from a **2-bits register with load** and a **Combintional Shift right block**
 
-TODO
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-rst-03.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-04.png)  
 
 More information about these blocks in the following links:
 
