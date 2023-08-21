@@ -511,6 +511,12 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 ### Example 7: 4-bits Manual unary counter 
 
+Example of an unary counter that counts from 0 to `1111` (4). The counter is increased by 1 when the button is pressed
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-06.png)  
+
+## Standard Shift Right Register with reset (SR-rst)
+
 TODO
 * Example 8: SR-rst: Automatica unary counter
 * Example 9: Example SR-ld: serial transmitter (automatic)
