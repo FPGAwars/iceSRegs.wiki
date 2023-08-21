@@ -593,6 +593,14 @@ The `reset` input allow us to implement repetitive behaviours
 
 ## Standard Shift Right Register with load (SR-ld)  
 
+The **Shift Right register** with **load** (SR-ld) works exactly the same as the SR: it shifts the register value one bit to the right when the `shift` input is set. But it includes the `load` input for loading the external value located in its data input (`d`)
+
+TODO
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-01.png) 
+
+The `load` signal has the highest priority. When it is active (1), the register does not perform the shifting. The shifting is done on every clock cycle only done when `load` is NOT active (0)
+
 TODO
 * Example 9: Example SR-ld: serial transmitter (automatic)
 * Example 10: Example SR-ld: Serial transitter/receiver
