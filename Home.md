@@ -492,7 +492,7 @@ assign sout = q[0];
 
 ### Implementation 1  
 
-This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR block** is implemented from a **2-bits registers** and a **Combintional Shift right block**
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR block** is implemented from a **2-bits register** and a **Combintional Shift right block**
 
 TODO
 
