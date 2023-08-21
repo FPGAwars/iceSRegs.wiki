@@ -492,19 +492,16 @@ assign sout = q[0];
 
 ### Implementation 1  
 
-This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR block** is implemented from a **2-bits register** and a **Combintional Shift right block**
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR block** is implemented from a **2-bits register with load** and a **Combintional Shift right block**
 
 TODO
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-rst-03.png)  
 
-The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: eigher the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
-
 More information about these blocks in the following links:
 
 * **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
-* **IceReg** collection: [system registers](https://github.com/FPGAwars/iceRegs/wiki#system-registers)
-* **IceMux** collection: [Muxes](https://github.com/FPGAwars/iceMux/wiki#multiplexers)  
+* **IceReg** collection: [Registers](https://github.com/FPGAwars/iceRegs/wiki#registers-with-load-input)
 
 
 ### Implementation 2  
