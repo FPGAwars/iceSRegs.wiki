@@ -520,6 +520,24 @@ Example of an unary counter that counts from 0 to `1111` (4). The counter is inc
 
 The **Shift Right register** with **reset** (SR-rst) works exactly the same as the SR: it shifts the register value one bit to the right when the `shift` input is 1. But it includes the `rst` input for setting the register to its initial value (The one set in their Init top parameter)
 
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-rst-01.png)  
+
+### Verilog implementation
+
+This is the verilog implementation of the 2-bits SR-rst block
+
+TODO
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-02.png)
+
+The verilog code is shown below:
+
+```verilog
+```
+
+The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value. If `reset` is 0 then the `shift` inut is checked. It will shift to the right if it is set (and reset is `0`) 
+
+
 TODO
 * Example 8: SR-rst: Automatica unary counter
 * Example 9: Example SR-ld: serial transmitter (automatic)
