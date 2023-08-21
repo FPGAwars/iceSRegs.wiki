@@ -30,6 +30,7 @@
     * [Implementation 1](#implementation-1-2)  
     * [Implementation 2](#implementation-2-2)  
   * [Standard Shift right register (SR)](#standard-shift-right-register-sr)  
+    * [Verilog Implementation](#verilog-implementation-4)  
 
 
 # Introduction
