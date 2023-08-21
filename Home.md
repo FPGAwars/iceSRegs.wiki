@@ -527,16 +527,55 @@ The **Shift Right register** with **reset** (SR-rst) works exactly the same as t
 
 This is the verilog implementation of the 2-bits SR-rst block
 
-TODO
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-02.png)
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-rst-02.png)
 
 The verilog code is shown below:
 
 ```verilog
+//-- Generic Shift Right register
+//-- With reset input
+//-- Number of bits
+localparam N = 2;
+
+//-- Initial value
+reg [N-1:0] q = INI;
+
+always @(posedge clk)
+begin
+
+  //-- Reset
+  if (rst == 1)
+    q <= INI;
+    
+  else
+    //-- Shift to the right when the
+    //-- shift iput is 1
+    if (shift == 1)
+
+      //-- Shift to the right
+      q <= {sin,q[N-1:1]};
+end
+
+//-- Serial out: 
+//-- It is the least significant bit
+assign sout = q[0];
 ```
 
 The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value. If `reset` is 0 then the `shift` inut is checked. It will shift to the right if it is set (and reset is `0`) 
+
+### Implementation 1
+
+TODO
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented from a **2-bits system registers with reset** and a **Combintional Shift right block**
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-03.png)  
+
+More information about these blocks in the following links:
+
+* **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
+* **IceReg** collection: [system registers](https://github.com/FPGAwars/iceRegs/wiki#system-registers)
+
 
 
 TODO
