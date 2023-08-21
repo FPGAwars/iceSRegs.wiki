@@ -506,10 +506,7 @@ More information about these blocks in the following links:
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR block** is implemented connecting two [DFFs](https://github.com/FPGAwars/iceFF/wiki#dff) in cascade. This implementation is **equivalent** to the other two previous implementations
 
-TODO
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-04.png)  
-
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-05.png)  
 
 ### Example 6: 4-bits Manual unary counter 
 
