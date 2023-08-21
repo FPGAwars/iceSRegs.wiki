@@ -460,14 +460,33 @@ The Most significant bit (MSb) is read from the **si** (serial input) signal and
 
 This is the verilog implementation of the 2-bits SR block
 
-TODO
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-rst-02.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-03.png)  
 
 
 The verilog code is shown below:
 
 ```verilog
+//-- Generic Shift Right register
+//-- Number of bits
+localparam N = 2;
+
+//-- Initial value
+reg [N-1:0] q = INI;
+
+always @(posedge clk)
+begin
+
+  //-- Shift to the right when the
+  //-- shift iput is 1
+  if (shift == 1)
+
+    //-- Shift to the right
+    q <= {sin,q[N-1:1]};
+end
+
+//-- Serial out: 
+//-- It is the least significant bit
+assign sout = q[0];
 ```
 
 ### Implementation 1  
