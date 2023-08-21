@@ -34,6 +34,7 @@
     * [Implementation 1](#implementation-1-3)  
     * [Implementation 2](#implementation-2-3)  
     * [Example 7: 4-bits manual unary counter](#example-7-4-bits-manual-unary-counter)   
+  * [Standard Shift right register with reset (SR-rst)](#standard-shift-right-register-with-reset-sr-rst)   
 
 
 # Introduction
