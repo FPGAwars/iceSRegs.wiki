@@ -582,9 +582,16 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-rst-04.png)
 
+### Example 8: Module-5 unary counter 
+
+Example of an unary counter that counts from 0 to `1111` (4) and start it again from 0. The counter is increased every second
 
 TODO
-* Example 8: SR-rst: Automatica unary counter
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-06.png)  
+
+
+TODO
 * Example 9: Example SR-ld: serial transmitter (automatic)
 * Example 10: Example SR-ld: Serial transitter/receiver
 
