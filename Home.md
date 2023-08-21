@@ -36,6 +36,7 @@
     * [Example 7: 4-bits manual unary counter](#example-7-4-bits-manual-unary-counter)   
   * [Standard Shift right register with reset (SR-rst)](#standard-shift-right-register-with-reset-sr-rst)   
     * [Verilog Implementation](#verilog-implementation-5)  
+    * [Implementation 1](#implementation-1-4)  
 
 
 # Introduction
