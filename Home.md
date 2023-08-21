@@ -470,10 +470,14 @@ The verilog code is shown below:
 ```verilog
 ```
 
+### Implementation 1  
+
+### Implementation 2  
+
+### Example 6: 4-bits Manual unary counter 
 
 TODO
-* Example SR: Manual unary counter
-* Example SR-rst: Automatica unary counter
+* Example 7: SR-rst: Automatica unary counter
 * Example SR-ld: serial transmitter (automatic)
 * Example SR-ld: Serial transitter/receiver
 
