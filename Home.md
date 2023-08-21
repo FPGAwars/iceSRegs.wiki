@@ -447,7 +447,7 @@ This implementation is **equivalent** to the other two previous implementations
 
 ## Standard Shift Right Register (SR)
 
-The **standard shift right register** (SR) or simply **shift right register** shifts its N-bits value one bit to the **right** when its `shift` input is active. If one cycle pulse is applied to this input, the value is shifted 1-bit to the right. If the `shift` input remains active, it behaves exactly the same as the systema shift right register (Shifting the value on every clock cycle)
+The **standard shift right register** (SR) or simply **shift right register** shifts its N-bits value one bit to the **right** when its `shift` input is active. If one cycle pulse is applied to this input, the value is shifted 1-bit to the right. If the `shift` input remains active, it behaves exactly the same as the system shift right register (Shifting the value on every clock cycle)
 
 As the shifting is controlled by the `shift` input, it allows us to shift the data at any rate of speed less than (or equal to) the system clock. Therefore these are the shift registers used for implementing serial transmiter/receivers with configurable speed
 
