@@ -575,6 +575,13 @@ More information about these blocks in the following links:
 * **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
 * **IceReg** collection: [Registers](https://github.com/FPGAwars/iceRegs/wiki#registers-with-reset-and-load-input)
 
+### Implementation 2
+
+TODO
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented connecting two [system DFF with reset](https://github.com/FPGAwars/iceFF/wiki#system-dff) in cascade. This implementation is **equivalent** to the other two previous implementations
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-04.png)
 
 
 TODO
