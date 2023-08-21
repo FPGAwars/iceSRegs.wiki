@@ -509,7 +509,7 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-05.png)  
 
-### Example 6: 4-bits Manual unary counter 
+### Example 7: 4-bits Manual unary counter 
 
 TODO
 * Example 7: SR-rst: Automatica unary counter
