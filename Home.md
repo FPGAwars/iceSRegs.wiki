@@ -681,7 +681,9 @@ The **timming generator** is implemented by the `heart-tic-hz` from the **icehea
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-06.png)  
 
+**The receiver** is implemented by two register. The first one is connected to the serial line and converts from serial to paralell. The second one is for storing the received data
 
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-07.png)  
 
 
 TODO
