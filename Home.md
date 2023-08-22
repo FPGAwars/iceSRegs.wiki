@@ -661,6 +661,28 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-04.png)
 
+### Example 9: 4-bits serial transmitter-receiver 
+
+This is an example of the serial transmision of a 4-bits data (`0xa`) from the transmitter to the receiver at the rate of speed of 1 bit per second
+
+The circuit is divided in four parts:
+
+* **Timming generator**: It generates que `tik` signal every second. It is the clock used for the transmission/reception. When this signal is active (every second) the `LED7` is toggled, for debugging purposes
+* **Transmitter**: It transmits the data `0xa`. Converts from parallel to serial
+* **Receiver**: It receives the data and stores it in a 4-bit register. Serial to parallel conversion
+* **Controller**: It generates the control signals the perform the needed actions on the transmitter/receiver
+
+The **timming generator** is implemented by the `heart-tic-hz` from the **iceheart** collection
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-05.png)  
+
+**The transmitter**
+
+
+
+
+
+
 TODO
 * Example 9: Example SR-ld: serial transmitter (automatic)
 * Example 10: Example SR-ld: Serial transitter/receiver
