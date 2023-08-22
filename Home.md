@@ -40,6 +40,7 @@
     * [Implementation 2](#implementation-2-4)  
     * [Example 8: Module 5 unary counter](#example-8-module-5-unary-counter)  
   * [Standar Shift right register with load (SR-ld)](#standard-shift-right-register-with-load-sr-ld)  
+    * [Verilog Implementation](https://github.com/FPGAwars/iceSRegs/wiki#verilog-implementation-6)  
 
 
 # Introduction
