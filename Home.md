@@ -685,9 +685,21 @@ The **timming generator** is implemented by the `heart-tic-hz` from the **icehea
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-07.png)  
 
+**The controller** is in charge of generating the signals `load`, `shift` and `rx`:
+
+* `load`: It is generated initially for loading the data to transfer
+* `shift`: It shifts both the receiver and transmitter registers
+* `rx`: It is generated in the end for capturing the received data 
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-08.png)  
+
+This is the complete example:
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-09.png)  
+
+## Standard Shift Right Register with load and reset (SR-ld-rst)  
 
 TODO
-* Example 9: Example SR-ld: serial transmitter (automatic)
 * Example 10: Example SR-ld: Serial transitter/receiver
 
 -------
