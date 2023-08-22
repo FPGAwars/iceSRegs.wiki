@@ -651,7 +651,13 @@ More information about these blocks in the following links:
 
 * **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
 * **IceReg** collection: [Registers](https://github.com/FPGAwars/iceRegs/wiki#registers-with-load-input)  
-* **IceMux* collection: [Mux 2-1](https://github.com/FPGAwars/iceMux/wiki#mux-2-1)  
+* **IceMux** collection: [Mux 2-1](https://github.com/FPGAwars/iceMux/wiki#mux-2-1)  
+
+### Implementation 2
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-ld block** is implemented connecting two [DFFs](https://github.com/FPGAwars/iceFF/wiki#dff) in cascade. This implementation is **equivalent** to the other two previous implementations
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-rst-04.png)
 
 TODO
 * Example 9: Example SR-ld: serial transmitter (automatic)
