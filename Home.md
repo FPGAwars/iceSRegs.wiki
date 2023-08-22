@@ -677,9 +677,9 @@ The **timming generator** is implemented by the `heart-tic-hz` from the **icehea
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-05.png)  
 
-**The transmitter**
+**The transmitter** is implemented by a **SR-ld** register that loads the paralell data `0xa`. The current value of this register is shown on the LEDs
 
-
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-06.png)  
 
 
 
