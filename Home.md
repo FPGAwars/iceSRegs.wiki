@@ -641,6 +641,18 @@ assign sout = q[0];
 
 The `load` signal has the higest priority. When `load` is `1`, the regiter is loaded with the external data. If `load` is 0 then the `shift` input is checked. It will shift to the right if it is set (and load is `0`) 
 
+### Implementation 1
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-ld block** is implemented from a **2-bits registers** a **Combintional Shift right block** and a **2-1 Mux** 
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-03.png)  
+
+More information about these blocks in the following links:
+
+* **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
+* **IceReg** collection: [Registers](https://github.com/FPGAwars/iceRegs/wiki#registers-with-load-input)  
+* **IceMux* collection: [Mux 2-1](https://github.com/FPGAwars/iceMux/wiki#mux-2-1)  
+
 TODO
 * Example 9: Example SR-ld: serial transmitter (automatic)
 * Example 10: Example SR-ld: Serial transitter/receiver
