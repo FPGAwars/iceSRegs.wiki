@@ -656,9 +656,9 @@ More information about these blocks in the following links:
 
 ### Implementation 2
 
-This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-ld block** is implemented connecting two [DFFs](https://github.com/FPGAwars/iceFF/wiki#dff) in cascade. This implementation is **equivalent** to the other two previous implementations
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-ld block** is implemented connecting two [DFFs](https://github.com/FPGAwars/iceFF/wiki#dff) in cascade with two [2-1 Muxex](https://github.com/FPGAwars/iceMux/wiki#mux-2-1). This implementation is **equivalent** to the other two previous implementations
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-rst-04.png)
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-04.png)
 
 TODO
 * Example 9: Example SR-ld: serial transmitter (automatic)
