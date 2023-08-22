@@ -43,6 +43,7 @@
     * [Verilog Implementation](https://github.com/FPGAwars/iceSRegs/wiki#verilog-implementation-6)  
     * [Implementation 1](https://github.com/FPGAwars/iceSRegs/wiki#implementation-1-5)  
     * [Implementation 2](https://github.com/FPGAwars/iceSRegs/wiki#implementation-2-5)  
+    * [Example 9: 4-bits serial transmitter-receiver](#example-9-4-bits-serial-transmitter-receiver)  
 
 
 # Introduction
