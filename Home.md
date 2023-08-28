@@ -784,13 +784,11 @@ The **SL register** shifts its value one bit to the **left**. All the flavours h
 
 The **system shift left register** (Sys-SL) shifts its N-bits value one bit to the **left** on **every clock cycle**. Therefore, this component is all the time Shifting to the left, at the system clock frecuency (very fast)
 
-TODO
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-01.png)
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-01.png)
+The **Least significant bit** (lsb) is read from the **si** (serial input) signal and the **Most significant bit** (MSb) is output to the **so** pin. The top blue arrow indicates the direction of the shift: to the left
 
-The Most significant bit (MSb) is read from the **si** (serial input) signal and the Least significant bit (lsb) is output to the **so** pin. The top blue arrow indicates the direction of the shift: to the right
-
-An N-bits system right register is implemented by connecting **N flip-flops in cascade**.  If we want to implement for example an 8-bit shift register to the right in Icestudio, we need to place 8 system flip-flops in a row and connect the output of one flip-flop to the input of the next one. This operation is very simple and easy but **it does not scale well**. If we want to expand it to a 32-bit shift register, for example, we need to add and connect 24 more flip-flops... it is time consuming
+An N-bits system left register is implemented by connecting **N flip-flops in cascade**.  If we want to implement for example an 8-bit shift register to the left in Icestudio, we need to place 8 system flip-flops in a row and connect the output of one flip-flop to the input of the next one. As in icestudio inputs are located on the left and outputs on the right, labels are used for the connections. This operation is very simple and easy but **it does not scale well**. If we want to expand it to a 32-bit shift register, for example, we need to add and connect 24 more flip-flops... (along with their labels) it is time consuming
 
 That is the reason why **the main implementation** of these register is done in **verilog**. But for shift registers with few bits you will find two more equivalent implementations using Icestudio blocks:
 
