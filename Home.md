@@ -797,6 +797,37 @@ That is the reason why **the main implementation** of these register is done in 
 
 If you just want to use the system shift registers for your projects, it is recommended the verilog implementation (the default). For education purposes you can study and modify the other implementation (block implementations)
 
+### Verilog implementation
+
+This is the verilog implementation of the 2-bits Sys-SL block
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-02.png)
+
+The verilog code is shown below:
+
+```verilog
+//-- Generic Shift Left
+//-- System register
+//-- Number of bits
+localparam N = 2;
+
+//-- Initial value
+reg [N-1:0] q = INI;
+
+always @(posedge clk)
+begin
+  //-- Shift to the left
+  q <= {q[N-2], sin};
+end
+
+//-- Serial out: 
+//-- It is the most significant bit
+assign sout = q[N-1];
+```
+
+The code is generic for an N-bits System shift left register. The only difference is the value of the N parameter and the size of the ports in the Icestudio block
+
+
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
