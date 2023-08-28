@@ -782,9 +782,9 @@ The **SL register** shifts its value one bit to the **left**. All the flavours h
 
 ## System Shift Left Registers (Sys-SL)
 
-TODO
+The **system shift left register** (Sys-SL) shifts its N-bits value one bit to the **left** on **every clock cycle**. Therefore, this component is all the time Shifting to the left, at the system clock frecuency (very fast)
 
-The **system shift right register** (Sys-SR) shifts its N-bits value one bit to the **right** on **every clock cycle**. Therefore, this component is all the time Shifting to the right, at the system clock frecuency (very fast)
+TODO
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-01.png)
 
