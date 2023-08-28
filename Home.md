@@ -700,6 +700,12 @@ This is the complete example:
 
 ## Standard Shift Right Register with load and reset (SR-ld-rst)  
 
+The **Shift Right register** with **load** and **reset**  (SR-ld-rst) works exactly the same as the SR-ld, but it includes the `reset` input for restoring the initial value
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-rst-01.png) 
+
+The `reset` signal has the highest priority. When it is active (1), the register loads its initial value. The `load` signal has the next priority. It only works if `reset` is not active. Finally, the less priority is for the `shift` signal. It only works if both `reset` and `load` are inactive
+
 TODO
 * Example 10: Example SR-ld: Serial transitter/receiver
 
