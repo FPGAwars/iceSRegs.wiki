@@ -47,6 +47,7 @@
   * [Standard shift right register with load and reset (SR-ld-rst)](#standard-shift-right-register-with-load-and-reset-sr-ld-rst)    
     * [Verilog implementation](#verilog-implementation-7)  
     * [Implementation 1](#implementation-1-6)  
+    * [Implementation 2](#implementation-2-6)  
 
 
 # Introduction
