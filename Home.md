@@ -765,6 +765,12 @@ More information about these blocks in the following links:
 * **IceReg** collection: [Registers](https://github.com/FPGAwars/iceRegs/wiki#registers-with-reset-and-load-input)  
 * **IceMux** collection: [Mux 2-1](https://github.com/FPGAwars/iceMux/wiki#mux-2-1) 
 
+### Implementation 2
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-ld-rst block** is implemented connecting two [DFFs](https://github.com/FPGAwars/iceFF/wiki#dff) with reset in cascade with two [2-1 Muxex](https://github.com/FPGAwars/iceMux/wiki#mux-2-1). This implementation is **equivalent** to the other two previous implementations
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-rst-04.png)
+
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
