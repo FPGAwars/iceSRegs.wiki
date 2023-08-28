@@ -777,9 +777,7 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 The **SL register** shifts its value one bit to the **left**. All the flavours have an arrow pointing to the left at the top. In this figure the 8 flavours for the **2-bits Shift left register** are shown:
 
-TODO
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-01.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SL-01.png)  
 
 
 -------
