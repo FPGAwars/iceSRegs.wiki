@@ -45,6 +45,7 @@
     * [Implementation 2](https://github.com/FPGAwars/iceSRegs/wiki#implementation-2-5)  
     * [Example 9: 4-bits serial transmitter-receiver](#example-9-4-bits-serial-transmitter-receiver)  
   * [Standard shift right register with load and reset (SR-ld-rst)](#standard-shift-right-register-with-load-and-reset-sr-ld-rst)    
+    * [Verilog implementation](#verilog-implementation-7)  
 
 
 # Introduction
