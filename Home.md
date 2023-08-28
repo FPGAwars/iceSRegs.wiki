@@ -752,6 +752,18 @@ assign sout = q[0];
 
 This implementation shows clearly the signals priority: the high priority por the `reset` signal, then `load` and `shift` with the lowest priority
 
+### Implementation 1
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-ld block** is implemented from a **2-bits registers** a **Combintional Shift right block** and a **2-1 Mux** 
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-rst-03.png)  
+
+More information about these blocks in the following links:
+
+* **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
+* **IceReg** collection: [Registers](https://github.com/FPGAwars/iceRegs/wiki#registers-with-reset-and-load-input)  
+* **IceMux** collection: [Mux 2-1](https://github.com/FPGAwars/iceMux/wiki#mux-2-1) 
+
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
