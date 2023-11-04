@@ -116,17 +116,20 @@ The verilog code is shown below:
 localparam N = 2;
 
 //-- Initial value
-reg [N-1:0] q = INI;
+reg [N-1:0] qi = INI;
 
 always @(posedge clk)
 begin
   //-- Shift to the right
-  q <= {sin,q[N-1]};
+  qi <= {sin,q[N-1:1]};
 end
 
 //-- Serial out: 
 //-- It is the least significant bit
-assign sout = q[0];
+assign sout = qi[0];
+
+//-- Paralell out
+assign q = qi;
 ```
 
 The code is generic for an N-bits System shift right register. The only difference is the value of the N parameter and the size of the ports in the Icestudio block
