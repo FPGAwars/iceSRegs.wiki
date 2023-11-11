@@ -200,7 +200,7 @@ The verilog code is shown below:
 localparam N = 2;
 
 //-- Initial value
-reg [N-1:0] q = INI;
+reg [N-1:0] qi = INI;
 
 always @(posedge clk)
 begin
@@ -208,15 +208,18 @@ begin
   //-- Reset
   if (rst==1)
     //-- Capture initial value
-    q <= INI;  
+    qi <= INI;  
   else
     //-- Shift to the right
-    q <= {sin,q[N-1]};
+    qi <= {sin,qi[N-1:1]};
 end
 
 //-- Serial out: 
 //-- It is the least significant bit
-assign sout = q[0];
+assign sout = qi[0];
+
+//-- Paralell out
+assign q = qi;
 ```
 
 The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value (and no shift is performed). It will only shift to the right if `reset` is `0` 
