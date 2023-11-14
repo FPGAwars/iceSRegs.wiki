@@ -283,23 +283,27 @@ The verilog code is shown below:
 localparam N = 3;
 
 //-- Initial value
-reg [N-1:0] q = INI;
+reg [N-1:0] qi = INI;
 
 always @(posedge clk)
 begin
 
   //-- Load
-  if (load == 1'b1)
+  if (load==1)
     //-- Capture the value
-    q <= d;  
+    qi <= d;  
   else
     //-- Shift to the right
-    q <= {sin,q[N-1:1]};
+    qi <= {sin,q[N-1:1]};
 end
 
 //-- Serial out: 
 //-- It is the least significant bit
-assign sout = q[0];
+assign sout = qi[0];
+
+//-- Paralell out
+assign q = qi;
+
 ``` 
 
 It can be seen that `load` has the highest priority: it is the first condition checked. If not active, then the shifting is performed
