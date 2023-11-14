@@ -504,10 +504,10 @@ The verilog code is shown below:
 ```verilog
 //-- Generic Shift Right register
 //-- Number of bits
-localparam N = 2;
+localparam N = 3;
 
 //-- Initial value
-reg [N-1:0] q = INI;
+reg [N-1:0] qi = INI;
 
 always @(posedge clk)
 begin
@@ -517,12 +517,15 @@ begin
   if (shift == 1)
 
     //-- Shift to the right
-    q <= {sin,q[N-1:1]};
+    qi <= {sin,qi[N-1:1]};
 end
 
 //-- Serial out: 
 //-- It is the least significant bit
-assign sout = q[0];
+assign sout = qi[0];
+
+//-- Paralell out
+assign q = qi;
 ```
 
 ### Implementation 1  
