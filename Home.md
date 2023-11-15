@@ -572,14 +572,14 @@ The verilog code is shown below:
 localparam N = 2;
 
 //-- Initial value
-reg [N-1:0] q = INI;
+reg [N-1:0] qi = INI;
 
 always @(posedge clk)
 begin
 
   //-- Reset
   if (rst == 1)
-    q <= INI;
+    qi <= INI;
     
   else
     //-- Shift to the right when the
@@ -587,12 +587,15 @@ begin
     if (shift == 1)
 
       //-- Shift to the right
-      q <= {sin,q[N-1:1]};
+      qi <= {sin,qi[N-1:1]};
 end
 
 //-- Serial out: 
 //-- It is the least significant bit
-assign sout = q[0];
+assign sout = qi[0];
+
+//-- Paralell out
+assign q = qi;
 ```
 
 The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value. If `reset` is 0 then the `shift` inut is checked. It will shift to the right if it is set (and reset is `0`) 
