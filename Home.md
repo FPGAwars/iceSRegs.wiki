@@ -648,14 +648,14 @@ The verilog code is shown below:
 localparam N = 2;
 
 //-- Initial value
-reg [N-1:0] q = INI;
+reg [N-1:0] qi = INI;
 
 always @(posedge clk)
 begin
 
   //-- Load
   if (load == 1)
-    q <= din[1:0];
+    qi <= din[1:0];
     
   else
     //-- Shift to the right when the
@@ -663,12 +663,15 @@ begin
     if (shift == 1)
 
       //-- Shift to the right
-      q <= {sin,q[N-1:1]};
+      qi <= {sin,qi[N-1:1]};
 end
 
 //-- Serial out: 
 //-- It is the least significant bit
-assign sout = q[0];
+assign sout = qi[0];
+
+//-- Paralell out
+assign q = qi;
 ```
 
 The `load` signal has the higest priority. When `load` is `1`, the regiter is loaded with the external data. If `load` is 0 then the `shift` input is checked. It will shift to the right if it is set (and load is `0`) 
