@@ -752,19 +752,19 @@ The verilog code is shown below:
 localparam N = 2;
 
 //-- Initial value
-reg [N-1:0] q = INI;
+reg [N-1:0] qi = INI;
 
 always @(posedge clk)
 begin
 
   //-- Reset has the higher priority
   if (rst == 1)
-    q <= INI;
+    qi <= INI;
     
   else 
     //-- Load
     if (load == 1)
-      q <= din[1:0];
+      qi <= din[1:0];
     
     else
       //-- Shift to the right when the
@@ -772,12 +772,15 @@ begin
       if (shift == 1)
 
         //-- Shift to the right
-        q <= {sin,q[N-1:1]};
+        qi <= {sin,qi[N-1:1]};
 end
 
 //-- Serial out: 
 //-- It is the least significant bit
-assign sout = q[0];
+assign sout = qi[0];
+
+//-- Paralell out
+assign q = qi;
 ```
 
 This implementation shows clearly the signals priority: the high priority por the `reset` signal, then `load` and `shift` with the lowest priority
