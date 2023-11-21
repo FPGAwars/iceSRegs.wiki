@@ -52,6 +52,7 @@
   * [System Shift Left Registers (Sys-sl)](#system-shift-left-registers-sys-sl)   
     * [Verilog implementation](#verilog-implementation-8)   
     * [Implementation 1](#implementation-1-7)  
+    * [Implementation 2](#implementation-2-7)  
 
 
 # Introduction
