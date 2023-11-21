@@ -53,6 +53,7 @@
     * [Verilog implementation](#verilog-implementation-8)   
     * [Implementation 1](#implementation-1-7)  
     * [Implementation 2](#implementation-2-7)  
+  * [System Shift Left registers with reset (Sys-sl-rst)](#system-shift-left-registers-with-reset-sys-sl-rst)  
 
 
 # Introduction
