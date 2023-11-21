@@ -862,8 +862,6 @@ The code is generic for an N-bits System shift left register. The only differenc
 
 ### Implementation 1
 
-TODO
-
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SL block** is implemented from a **2-bits system registers** and a **Combintional Shift left block**
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-03.png)  
