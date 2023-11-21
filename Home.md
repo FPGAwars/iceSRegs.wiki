@@ -841,17 +841,21 @@ The verilog code is shown below:
 localparam N = 2;
 
 //-- Initial value
-reg [N-1:0] q = INI;
+reg [N-1:0] qi = INI;
 
 always @(posedge clk)
 begin
   //-- Shift to the left
-  q <= {q[N-2], sin};
+  qi <= {qi[N-2:0], sin};
 end
 
 //-- Serial out: 
 //-- It is the most significant bit
-assign sout = q[N-1];
+assign sout = qi[N-1];
+
+//-- Paralell out
+assign q = qi;
+
 ```
 
 The code is generic for an N-bits System shift left register. The only difference is the value of the N parameter and the size of the ports in the Icestudio block
@@ -860,7 +864,7 @@ The code is generic for an N-bits System shift left register. The only differenc
 
 TODO
 
-This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR block** is implemented from a **2-bits system registers** and a **Combintional Shift right block**
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SL block** is implemented from a **2-bits system registers** and a **Combintional Shift left block**
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-03.png)  
 
