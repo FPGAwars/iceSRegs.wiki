@@ -872,7 +872,7 @@ More information about these blocks in the following links:
 * **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
 * **IceReg** collection: [system registers](https://github.com/FPGAwars/iceRegs/wiki#system-registers)
 
-### Implementation 2: System DFF in cascade
+### Implementation 2
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SL block** is implemented connecting two [system DFF](https://github.com/FPGAwars/iceFF/wiki#system-dff) in cascade. This implementation is **equivalent** to the other two previous implementations
 
