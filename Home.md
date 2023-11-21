@@ -872,10 +872,19 @@ More information about these blocks in the following links:
 * **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
 * **IceReg** collection: [system registers](https://github.com/FPGAwars/iceRegs/wiki#system-registers)
 
-### Implementation 2
+### Implementation 2: System DFF in cascade
 
-TODO
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SL block** is implemented connecting two [system DFF](https://github.com/FPGAwars/iceFF/wiki#system-dff) in cascade. This implementation is **equivalent** to the other two previous implementations
 
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-04.png)  
+
+## TODO
+
+## System Shift Right Registers with reset (Sys-SR-rst)  
+
+The **System Shift Right register** with **reset** (Sys-SR-rst) works exactly the same as the Sys-SR: it shifts the register value one bit to the right on every clock cycle. But it includes the `rst` input for setting the register to its initial value (The one set in their Init top parameter)
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-01.png)  
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
