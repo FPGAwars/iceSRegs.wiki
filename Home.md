@@ -883,9 +883,48 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 The **System Shift Left register** with **reset** (Sys-SL-rst) works exactly the same as the Sys-SL: it shifts the register value one bit to the left on every clock cycle. But it includes the `rst` input for setting the register to its initial value (The one set in their Init top parameter)
 
-TODO
-
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-rst-01.svg)  
+
+### Verilog implementation
+
+
+TODO
+This is the verilog implementation of the 2-bits Sys-SR-rst block
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-02.png)
+
+The verilog code is shown below:
+
+```verilog
+//-- Generic Shift Right
+//-- System register with reset
+//-- Number of bits
+localparam N = 2;
+
+//-- Initial value
+reg [N-1:0] qi = INI;
+
+always @(posedge clk)
+begin
+
+  //-- Reset
+  if (rst==1)
+    //-- Capture initial value
+    qi <= INI;  
+  else
+    //-- Shift to the right
+    qi <= {sin,qi[N-1:1]};
+end
+
+//-- Serial out: 
+//-- It is the least significant bit
+assign sout = qi[0];
+
+//-- Paralell out
+assign q = qi;
+```
+
+The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value (and no shift is performed). It will only shift to the right if `reset` is `0` 
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
