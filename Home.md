@@ -49,11 +49,11 @@
     * [Implementation 1](#implementation-1-6)  
     * [Implementation 2](#implementation-2-6)  
 * [Shift Left registers (SL)](#shift-left-registers-sl)  
-  * [System Shift Left Registers (Sys-sl)](#system-shift-left-registers-sys-sl)   
+  * [System Shift Left Registers (Sys-SL)](#system-shift-left-registers-sys-sl)   
     * [Verilog implementation](#verilog-implementation-8)   
     * [Implementation 1](#implementation-1-7)  
     * [Implementation 2](#implementation-2-7)  
-  * [System Shift Left registers with reset (Sys-sl-rst)](#system-shift-left-registers-with-reset-sys-sl-rst)  
+  * [System Shift Left registers with reset (Sys-SL-rst)](#system-shift-left-registers-with-reset-sys-sl-rst)  
 
 
 # Introduction
