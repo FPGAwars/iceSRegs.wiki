@@ -885,7 +885,7 @@ The **System Shift Left register** with **reset** (Sys-SL-rst) works exactly the
 
 TODO
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-01.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-rst-01.svg)  
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
