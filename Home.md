@@ -866,7 +866,7 @@ The code is generic for an N-bits System shift left register. The only differenc
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SL block** is implemented from a **2-bits system registers** and a **Combintional Shift left block**
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-03.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-03.png)  
 
 More information about these blocks in the following links:
 
@@ -883,7 +883,7 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 TODO
 
-The **System Shift Right register** with **reset** (Sys-SR-rst) works exactly the same as the Sys-SR: it shifts the register value one bit to the right on every clock cycle. But it includes the `rst` input for setting the register to its initial value (The one set in their Init top parameter)
+The **System Shift Left register** with **reset** (Sys-SL-rst) works exactly the same as the Sys-SL: it shifts the register value one bit to the left on every clock cycle. But it includes the `rst` input for setting the register to its initial value (The one set in their Init top parameter)
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-01.png)  
 
