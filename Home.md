@@ -881,9 +881,9 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 ## System Shift Left Registers with reset (Sys-SL-rst)  
 
-TODO
-
 The **System Shift Left register** with **reset** (Sys-SL-rst) works exactly the same as the Sys-SL: it shifts the register value one bit to the left on every clock cycle. But it includes the `rst` input for setting the register to its initial value (The one set in their Init top parameter)
+
+TODO
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-01.png)  
 
