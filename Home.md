@@ -946,9 +946,9 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 ## System Shift Left Registers with load (Sys-SL-ld)  
 
-TODO
+The **System Shift Left register** with **load** (Sys-SL-ld) works exactly the same as the Sys-SL: it shifts the register value one bit to the left on every clock cycle. But it includes the `load` input for loading the external value located in its data input (`d`)
 
-The **System Shift Right register** with **load** (Sys-SR-ld) works exactly the same as the Sys-SR: it shifts the register value one bit to the right on every clock cycle. But it includes the `load` input for loading the external value located in its data input (`d`)
+TODO
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-01.png) 
 
