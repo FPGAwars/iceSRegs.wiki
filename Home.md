@@ -57,6 +57,7 @@
     * [Verilog implementation](#verilog-implementation-9)  
     * [Implementation 1](#implementation-1-8)  
     * [Implementation 2](#implementation-2-8)  
+  * [System Shift Left with load (Sys-SL-ld)](#system-shift-left-registers-with-load-sys-sl-ld)  
 
 
 # Introduction
@@ -943,7 +944,7 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-rst-04.png)
 
-## System Shift Left Registers with load (Sys-SR-ld)  
+## System Shift Left Registers with load (Sys-SL-ld)  
 
 TODO
 
