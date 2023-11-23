@@ -1031,45 +1031,41 @@ The `reset` signal has the **highest priority**. Then the `load` signal and fina
 
 ### Verilog implementation
 
+This is the verilog implementation of the 2-bits Sys-SL-ld-rst block
 
-TODO
-
-This is the verilog implementation of the 3-bits Sys-SR-ld-rst block
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-rst-02.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-ld-rst-02.png)  
 
 
 The verilog code is shown below:
 
 ```verilog
-//-- Generic Shift Right
+//-- Generic Shift Left
 //-- System register with reset
 //-- Number of bits
-localparam N = 3;
+localparam N = 2;
 
 //-- Initial value
 reg [N-1:0] qi = INI;
 
 always @(posedge clk)
 begin
-
-  //-- reset
+  //-- Reset
   if (rst==1)
-    qi <= INI;
-
-  else 
+    //-- Capture initial value
+    qi <= INI;  
+  else
     //-- Load
     if (load==1)
       //-- Capture the value
       qi <= d;  
     else
-      //-- Shift to the right
-      qi <= {sin,q[N-1:1]};
+      //-- Shift to the left
+      qi <= {qi[N-2:0], sin};
 end
 
 //-- Serial out: 
 //-- It is the least significant bit
-assign sout = qi[0];
+assign sout = qi[N-1];
 
 //-- Paralell out
 assign q = qi;
@@ -1078,6 +1074,8 @@ assign q = qi;
 It can be seen that `reset` has the highest priority: it is the first condition checked. If not active, then the `load` is checked. And finally, the shifting is performed
 
 ### Implementation 1
+
+TODO
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-ld-rst block** is implemented from a **2-bits system registers with reset** a **Combintional Shift right block** and a 2-bits **2-1 Mux**
 
