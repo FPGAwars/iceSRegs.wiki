@@ -1019,5 +1019,9 @@ The `load` signal is connected directly to the `load` input of the Systems DFFs.
 
 This implementation is **equivalent** to the other two previous implementations
 
+## System Shift Left Registers with load and reset (Sys-SL-ld-rst)  
+
+TODO
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
