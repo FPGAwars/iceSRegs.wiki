@@ -948,5 +948,75 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 TODO
 
+The **System Shift Right register** with **load** (Sys-SR-ld) works exactly the same as the Sys-SR: it shifts the register value one bit to the right on every clock cycle. But it includes the `load` input for loading the external value located in its data input (`d`)
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-01.png) 
+
+The `load` signal has the highest priority. When it is active (1), the register does not perform the shifting. The shifting is done on every clock cycle only done when `load` is NOT active (0)
+
+### Verilog implementation
+
+This is the verilog implementation of the 3-bits Sys-SR-ld block
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-02.png)  
+
+
+The verilog code is shown below:
+
+```verilog
+//-- Generic Shift Right
+//-- System register with reset
+//-- Number of bits
+localparam N = 3;
+
+//-- Initial value
+reg [N-1:0] qi = INI;
+
+always @(posedge clk)
+begin
+
+  //-- Load
+  if (load==1)
+    //-- Capture the value
+    qi <= d;  
+  else
+    //-- Shift to the right
+    qi <= {sin,q[N-1:1]};
+end
+
+//-- Serial out: 
+//-- It is the least significant bit
+assign sout = qi[0];
+
+//-- Paralell out
+assign q = qi;
+
+``` 
+
+It can be seen that `load` has the highest priority: it is the first condition checked. If not active, then the shifting is performed
+
+### Implementation 1
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented from a **2-bits system registers** a **Combintional Shift right block** and a 2-bits **2-1 Mux**
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-03.png)
+system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: eigher the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
+
+More information about these blocks in the following links:
+
+* **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
+* **IceReg** collection: [system registers](https://github.com/FPGAwars/iceRegs/wiki#system-registers)
+* **IceMux** collection: [Muxes](https://github.com/FPGAwars/iceMux/wiki#multiplexers)  
+
+### Implementation 2
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-ld block** is implemented connecting two [system DFFs with load](https://github.com/FPGAwars/iceRegs/wiki#registers-with-load-input) in cascade
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-04.png)
+
+The `load` signal is connected directly to the `load` input of the Systems DFFs. They can eigher load the value from their `si` input (when load is 0) or from their `d` input when `load` is 1
+
+This implementation is **equivalent** to the other two previous implementations
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
