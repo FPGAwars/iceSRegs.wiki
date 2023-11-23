@@ -1011,11 +1011,9 @@ More information about these blocks in the following links:
 
 ### Implementation 2
 
-TODO
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SL-ld block** is implemented connecting two [system DFFs with load](https://github.com/FPGAwars/iceRegs/wiki#registers-with-load-input) in cascade
 
-This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-ld block** is implemented connecting two [system DFFs with load](https://github.com/FPGAwars/iceRegs/wiki#registers-with-load-input) in cascade
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-04.png)
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-ld-04.png)
 
 The `load` signal is connected directly to the `load` input of the Systems DFFs. They can eigher load the value from their `si` input (when load is 0) or from their `d` input when `load` is 1
 
