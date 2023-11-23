@@ -962,7 +962,7 @@ This is the verilog implementation of the 3-bits Sys-SL-ld block
 The verilog code is shown below:
 
 ```verilog
-//-- Generic Shift Right
+//-- Generic Shift Left
 //-- System register with reset
 //-- Number of bits
 localparam N = 3;
