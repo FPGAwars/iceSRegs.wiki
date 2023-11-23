@@ -927,11 +927,9 @@ The `reset` signal has the higest priority. When `reset` is `1`, the regiter is 
 
 ### Implementation 1
 
-TODO
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SL-rst block** is implemented from a **2-bits system registers with reset** and a **Combintional Shift left block**
 
-This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented from a **2-bits system registers with reset** and a **Combintional Shift right block**
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-03.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-rst-03.png)  
 
 More information about these blocks in the following links:
 
@@ -939,6 +937,8 @@ More information about these blocks in the following links:
 * **IceReg** collection: [system registers](https://github.com/FPGAwars/iceRegs/wiki#system-registers)
 
 ### Implementation 2
+
+TODO
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented connecting two [system DFF with reset](https://github.com/FPGAwars/iceFF/wiki#system-dff) in cascade. This implementation is **equivalent** to the other two previous implementations
 
