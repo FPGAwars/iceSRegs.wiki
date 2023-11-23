@@ -57,7 +57,7 @@
     * [Verilog implementation](#verilog-implementation-9)  
     * [Implementation 1](#implementation-1-8)  
     * [Implementation 2](#implementation-2-8)  
-  * [System Shift Left with load (Sys-SL-ld)](#system-shift-left-registers-with-load-sys-sl-ld)  
+  * [System Shift Left registers with load (Sys-SL-ld)](#system-shift-left-registers-with-load-sys-sl-ld)  
 
 
 # Introduction
