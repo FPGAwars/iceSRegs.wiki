@@ -55,6 +55,7 @@
     * [Implementation 2](#implementation-2-7)  
   * [System Shift Left registers with reset (Sys-SL-rst)](#system-shift-left-registers-with-reset-sys-sl-rst)  
     * [Verilog implementation](#verilog-implementation-9)  
+    * [Implementation 1](#implementation-1-8)  
 
 
 # Introduction
