@@ -888,9 +888,7 @@ The **System Shift Left register** with **reset** (Sys-SL-rst) works exactly the
 
 ### Verilog implementation
 
-
-TODO
-This is the verilog implementation of the 2-bits Sys-SR-rst block
+This is the verilog implementation of the 2-bits Sys-SL-rst block
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-02.png)
 
