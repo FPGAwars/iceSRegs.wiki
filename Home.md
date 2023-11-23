@@ -890,13 +890,13 @@ The **System Shift Left register** with **reset** (Sys-SL-rst) works exactly the
 
 This is the verilog implementation of the 2-bits Sys-SL-rst block
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-02.png)
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-rst-02.png)
 
 The verilog code is shown below:
 
 ```verilog
-//-- Generic Shift Right
-//-- System register with reset
+//-- Generic Shift Left
+//-- System register
 //-- Number of bits
 localparam N = 2;
 
@@ -905,19 +905,18 @@ reg [N-1:0] qi = INI;
 
 always @(posedge clk)
 begin
-
   //-- Reset
   if (rst==1)
     //-- Capture initial value
     qi <= INI;  
   else
-    //-- Shift to the right
-    qi <= {sin,qi[N-1:1]};
+    //-- Shift to the left
+    qi <= {qi[N-2:0], sin};
 end
 
 //-- Serial out: 
-//-- It is the least significant bit
-assign sout = qi[0];
+//-- It is the most significant bit
+assign sout = q[N-1];
 
 //-- Paralell out
 assign q = qi;
