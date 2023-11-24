@@ -1102,5 +1102,68 @@ This implementation is **equivalent** to the other two previous implementations
 
 ## Standard Shift Left Register (SL)
 
+The **standard shift left register** (SL) or simply **shift left register** shifts its N-bits value one bit to the **left** when its `shift` input is active. If one cycle pulse is applied to this input, the value is shifted 1-bit to the left. If the `shift` input remains active, it behaves exactly the same as the system shift left register (Shifting the value on every clock cycle)
+
+As the shifting is controlled by the `shift` input, it allows us to shift the data at any rate of speed less than (or equal to) the system clock. Therefore these shift registers are used for implementing serial transmiter/receivers with configurable speed
+
+TODO
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-02.png)
+
+The Most significant bit (MSb) is read from the **si** (serial input) signal and the Least significant bit (lsb) is output to the **so** pin. The top blue arrow indicates the direction of the shift: to the right
+
+### Verilog implementation
+
+This is the verilog implementation of the 2-bits SR block
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-03.png)  
+
+
+The verilog code is shown below:
+
+```verilog
+//-- Generic Shift Right register
+//-- Number of bits
+localparam N = 3;
+
+//-- Initial value
+reg [N-1:0] qi = INI;
+
+always @(posedge clk)
+begin
+
+  //-- Shift to the right when the
+  //-- shift iput is 1
+  if (shift == 1)
+
+    //-- Shift to the right
+    qi <= {sin,qi[N-1:1]};
+end
+
+//-- Serial out: 
+//-- It is the least significant bit
+assign sout = qi[0];
+
+//-- Paralell out
+assign q = qi;
+```
+
+### Implementation 1  
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR block** is implemented from a **2-bits register with load** and a **Combintional Shift right block**. The shift input is connected to the register's load input
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-04.png)  
+
+More information about these blocks in the following links:
+
+* **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
+* **IceReg** collection: [Registers](https://github.com/FPGAwars/iceRegs/wiki#registers-with-load-input)
+
+### Implementation 2  
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR block** is implemented connecting two [DFFs](https://github.com/FPGAwars/iceFF/wiki#dff) in cascade. This implementation is **equivalent** to the other two previous implementations
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-05.png)  
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
