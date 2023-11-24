@@ -1106,13 +1106,13 @@ The **standard shift left register** (SL) or simply **shift left register** shif
 
 As the shifting is controlled by the `shift` input, it allows us to shift the data at any rate of speed less than (or equal to) the system clock. Therefore these shift registers are used for implementing serial transmiter/receivers with configurable speed
 
-TODO
+![](https://github.com/FPGAwars/iceSRegs/raw/main/wiki/images/SL-01.svg)
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-02.png)
-
-The Most significant bit (MSb) is read from the **si** (serial input) signal and the Least significant bit (lsb) is output to the **so** pin. The top blue arrow indicates the direction of the shift: to the right
+The Least significant bit (lsb) is read from the **si** (serial input) signal and the Most significant bit (MSb) is output to the **so** pin. The top blue arrow indicates the direction of the shift: to the left
 
 ### Verilog implementation
+
+TODO
 
 This is the verilog implementation of the 2-bits SR block
 
