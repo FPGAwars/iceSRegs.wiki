@@ -1113,9 +1113,9 @@ The Least significant bit (lsb) is read from the **si** (serial input) signal an
 
 ### Verilog implementation
 
-TODO
+This is the verilog implementation of the 2-bits SL block
 
-This is the verilog implementation of the 2-bits SR block
+TODO
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-03.png)  
 
