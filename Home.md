@@ -1176,16 +1176,14 @@ The **Shift Left register** with **reset** (SL-rst) works exactly the same as th
 
 ### Verilog implementation
 
-TODO
+This is the verilog implementation of the 2-bits SL-rst block
 
-This is the verilog implementation of the 2-bits SR-rst block
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-rst-02.png)
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SL-rst-02.png)
 
 The verilog code is shown below:
 
 ```verilog
-//-- Generic Shift Right register
+//-- Generic Shift Left register
 //-- With reset input
 //-- Number of bits
 localparam N = 2;
@@ -1205,13 +1203,13 @@ begin
     //-- shift iput is 1
     if (shift == 1)
 
-      //-- Shift to the right
-      qi <= {sin,qi[N-1:1]};
+      //-- Shift to the left
+      qi <= {qi[N-2:0], sin};
 end
 
 //-- Serial out: 
 //-- It is the least significant bit
-assign sout = qi[0];
+assign sout = qi[N-1];
 
 //-- Paralell out
 assign q = qi;
@@ -1220,6 +1218,8 @@ assign q = qi;
 The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value. If `reset` is 0 then the `shift` inut is checked. It will shift to the right if it is set (and reset is `0`) 
 
 ### Implementation 1
+
+TODO
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-rst block** is implemented from a **2-bits registers with reset** and a **Combintional Shift right block**
 
