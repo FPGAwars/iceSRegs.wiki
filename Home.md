@@ -1150,9 +1150,9 @@ assign q = qi;
 
 ### Implementation 1  
 
-This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR block** is implemented from a **2-bits register with load** and a **Combintional Shift right block**. The shift input is connected to the register's load input
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SL block** is implemented from a **2-bits register with load** and a **Combintional Shift left block**. The shift input is connected to the register's load input
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-04.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SL-04.png)  
 
 More information about these blocks in the following links:
 
