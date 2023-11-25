@@ -1321,16 +1321,14 @@ The `reset` signal has the highest priority. When it is active (1), the register
 
 ### Verilog implementation
 
-TODO
+This is the verilog implementation of the 2-bits SL-ld-rst block
 
-This is the verilog implementation of the 2-bits SR-ld-rst block
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-rst-02.png)
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SL-ld-rst-01.png)
 
 The verilog code is shown below:
 
 ```verilog
-//-- Generic Shift Right register
+//-- Generic Shift Left register
 //-- With load and reset input
 //-- Number of bits
 localparam N = 2;
@@ -1355,13 +1353,13 @@ begin
       //-- shift input is 1
       if (shift == 1)
 
-        //-- Shift to the right
-        qi <= {sin,qi[N-1:1]};
+        //-- Shift to the left
+        qi <= {qi[N-2:0], sin};
 end
 
 //-- Serial out: 
 //-- It is the least significant bit
-assign sout = qi[0];
+assign sout = qi[N-1];
 
 //-- Paralell out
 assign q = qi;
@@ -1370,6 +1368,8 @@ assign q = qi;
 This implementation shows clearly the signals priority: the high priority por the `reset` signal, then `load` and `shift` with the lowest priority
 
 ### Implementation 1
+
+TODO
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-ld block** is implemented from a **2-bits registers** a **Combintional Shift right block** and a **2-1 Mux** 
 
