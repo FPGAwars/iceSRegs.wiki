@@ -78,6 +78,7 @@
     * [Implementation 1](#implementation-1-13)  
     * [Implementation 2](#implementation-2-13)  
   * [Standard Shift Left register with load an reset (SL-ld-rst)](#standard-shift-left-register-with-load-and-reset-sl-ld-rst)  
+    * [Verilog implementation](#verilog-implementation-15)   
 
 
 # Introduction
