@@ -1113,17 +1113,15 @@ The Least significant bit (lsb) is read from the **si** (serial input) signal an
 
 ### Verilog implementation
 
-This is the verilog implementation of the 2-bits SL block
+This is the verilog implementation of the **3-bits SL** block
 
-TODO
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-03.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SL-03.png)  
 
 
 The verilog code is shown below:
 
 ```verilog
-//-- Generic Shift Right register
+//-- Generic Shift left register
 //-- Number of bits
 localparam N = 3;
 
@@ -1133,17 +1131,17 @@ reg [N-1:0] qi = INI;
 always @(posedge clk)
 begin
 
-  //-- Shift to the right when the
+  //-- Shift to the left when the
   //-- shift iput is 1
   if (shift == 1)
 
-    //-- Shift to the right
-    qi <= {sin,qi[N-1:1]};
+    //-- Shift to the left
+    qi <= {qi[N-2:0], sin};
 end
 
 //-- Serial out: 
-//-- It is the least significant bit
-assign sout = qi[0];
+//-- It is the most significant bit
+assign sout = qi[N-1];
 
 //-- Paralell out
 assign q = qi;
