@@ -72,6 +72,7 @@
   * [Standard Shift Left Register with reset (SL-rst)](#standard-shift-left-register-with-reset-sl-rst)  
     * [Verilog implementation](#verilog-implementation-13)  
     * [Implementation 1](#implementation-1-12)  
+    * [Implementation 2](#implementation-2-12)  
 
 
 # Introduction
