@@ -1166,5 +1166,73 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SL-05.png)  
 
+## Standard Shift Left Register with reset (SL-rst)
+
+TODO
+
+The **Shift Right register** with **reset** (SR-rst) works exactly the same as the SR: it shifts the register value one bit to the right when the `shift` input is 1. But it includes the `rst` input for setting the register to its initial value (The one set in their Init top parameter)
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-rst-01.png)  
+
+### Verilog implementation
+
+This is the verilog implementation of the 2-bits SR-rst block
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-rst-02.png)
+
+The verilog code is shown below:
+
+```verilog
+//-- Generic Shift Right register
+//-- With reset input
+//-- Number of bits
+localparam N = 2;
+
+//-- Initial value
+reg [N-1:0] qi = INI;
+
+always @(posedge clk)
+begin
+
+  //-- Reset
+  if (rst == 1)
+    qi <= INI;
+    
+  else
+    //-- Shift to the right when the
+    //-- shift iput is 1
+    if (shift == 1)
+
+      //-- Shift to the right
+      qi <= {sin,qi[N-1:1]};
+end
+
+//-- Serial out: 
+//-- It is the least significant bit
+assign sout = qi[0];
+
+//-- Paralell out
+assign q = qi;
+```
+
+The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value. If `reset` is 0 then the `shift` inut is checked. It will shift to the right if it is set (and reset is `0`) 
+
+### Implementation 1
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-rst block** is implemented from a **2-bits registers with reset** and a **Combintional Shift right block**
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-rst-03.png)  
+
+More information about these blocks in the following links:
+
+* **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
+* **IceReg** collection: [Registers](https://github.com/FPGAwars/iceRegs/wiki#registers-with-reset-and-load-input)
+
+### Implementation 2
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-rst block** is implemented connecting two [DFF with reset](https://github.com/FPGAwars/iceFF/wiki#dff-with-reset) in cascade. This implementation is **equivalent** to the other two previous implementations
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-rst-04.png)
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
