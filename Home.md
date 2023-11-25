@@ -81,7 +81,7 @@
     * [Verilog implementation](#verilog-implementation-15)   
     * [Implementation 1](#implementation-1-14)  
     * [Implementation 2](#implementation-2-14)  
-
+* [Shift Left Right register (SLR)](#shift-left-right-registers-slr)  
 
 # Introduction
 
