@@ -68,6 +68,7 @@
   * [Standard Shift Left Register (SL)](#standard-shift-left-register-sl)  
     * [Verilog implementation](#verilog-implementation-12)  
     * [Implementation 1](#implementation-1-11)  
+    * [Implementation 2](#implementation-2-11)  
 
 
 # Introduction
