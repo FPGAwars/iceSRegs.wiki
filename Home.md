@@ -1248,16 +1248,14 @@ The `load` signal has the highest priority. When it is active (1), the register 
 
 ### Verilog implementation
 
-TODO
+This is the verilog implementation of the 2-bits SL-ld block
 
-This is the verilog implementation of the 2-bits SR-ld block
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-02.png)
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SL-ld-02.png)
 
 The verilog code is shown below:
 
 ```verilog
-//-- Generic Shift Right register
+//-- Generic Shift Left register
 //-- With reset input
 //-- Number of bits
 localparam N = 2;
@@ -1277,13 +1275,13 @@ begin
     //-- shift iput is 1
     if (shift == 1)
 
-      //-- Shift to the right
-      qi <= {sin,qi[N-1:1]};
+      //-- Shift to the left
+      qi <= {qi[N-2:0], sin};
 end
 
 //-- Serial out: 
-//-- It is the least significant bit
-assign sout = qi[0];
+//-- It is the most significant bit
+assign sout = qi[N-1];
 
 //-- Paralell out
 assign q = qi;
@@ -1292,6 +1290,8 @@ assign q = qi;
 The `load` signal has the higest priority. When `load` is `1`, the regiter is loaded with the external data. If `load` is 0 then the `shift` input is checked. It will shift to the right if it is set (and load is `0`) 
 
 ### Implementation 1
+
+TODO
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-ld block** is implemented from a **2-bits registers** a **Combintional Shift right block** and a **2-1 Mux** 
 
