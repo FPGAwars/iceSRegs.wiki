@@ -83,9 +83,10 @@
     * [Implementation 2](#implementation-2-14)  
 * [Shift Left Right register (SLR)](#shift-left-right-registers-slr)  
   * [System Shift Left Right Register (Sys-SLR)](#system-shift-left-right-registers-sys-slr)  
-  * [Verilog implementation](#verilog-implementation-16)  
-  * [Implementation 1: System register and combinational shift and right block](#implementation-1-system-register-and-combinational-shift-and-right-blocks)  
-  * [Implementation 2: System DFF in cascade](#implementation-2-system-dff-in-cascade-1)  
+    * [Verilog implementation](#verilog-implementation-16)  
+    * [Implementation 1: System register and combinational shift and right block](#implementation-1-system-register-and-combinational-shift-and-right-blocks)  
+    * [Implementation 2: System DFF in cascade](#implementation-2-system-dff-in-cascade-1)  
+  * [System Shift Left Right register with reset (Sys-SLR-rst)](#system-shift-left-right-registers-with-reset-sys-slr-rst)  
 
 # Introduction
 
