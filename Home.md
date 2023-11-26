@@ -83,6 +83,7 @@
     * [Implementation 2](#implementation-2-14)  
 * [Shift Left Right register (SLR)](#shift-left-right-registers-slr)  
   * [System Shift Left Right Register (Sys-SLR)](#system-shift-left-right-registers-sys-slr)  
+  * [Verilog implementation](#verilog-implementation-16)  
 
 # Introduction
 
