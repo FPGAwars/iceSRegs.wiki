@@ -1474,5 +1474,7 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-04.png)  
 
+## System Shift Left Right Registers with reset (Sys-SLR-rst)  
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
