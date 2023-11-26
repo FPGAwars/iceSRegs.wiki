@@ -1396,9 +1396,9 @@ The **SLR register** shifts its value one bit to the **left** or to the **right*
 
 ## System Shift Left Right Registers (Sys-SLR)
 
-TODO
+The **system shift left right register** (Sys-SLR) shifts its N-bits value one bit to the **left** or to the **right**, depending on its input `lr`, on **every clock cycle**. Therefore, this component is all the time Shifting to the right or left, at the system clock frecuency (very fast)
 
-The **system shift right register** (Sys-SR) shifts its N-bits value one bit to the **right** on **every clock cycle**. Therefore, this component is all the time Shifting to the right, at the system clock frecuency (very fast)
+TODO
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-01.png)
 
