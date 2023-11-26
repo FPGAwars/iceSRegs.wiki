@@ -89,6 +89,7 @@
   * [System Shift Left Right register with reset (Sys-SLR-rst)](#system-shift-left-right-registers-with-reset-sys-slr-rst)  
     * [Verilog implementation](#verilog-implementation-17)  
     * [Implementation 1](#implementation-1-15)  
+    * [Implementation 2](#implementation-2-15)  
 
 # Introduction
 
