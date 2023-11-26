@@ -82,6 +82,7 @@
     * [Implementation 1](#implementation-1-14)  
     * [Implementation 2](#implementation-2-14)  
 * [Shift Left Right register (SLR)](#shift-left-right-registers-slr)  
+  * [System Shift Left Right Register (Sys-SLR)](#system-shift-left-right-registers-sys-slr)  
 
 # Introduction
 
