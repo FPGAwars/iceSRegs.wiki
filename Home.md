@@ -1477,11 +1477,9 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 ## System Shift Left Right Registers with reset (Sys-SLR-rst)  
 
-TODO
+The **System Shift Left Right register** with **reset** (Sys-SLR-rst) works exactly the same as the Sys-SLR: it shifts the register value one bit to the right or left on every clock cycle. But it includes the `rst` input for setting the register to its initial value (The one set in their Init top parameter)
 
-The **System Shift Right register** with **reset** (Sys-SR-rst) works exactly the same as the Sys-SR: it shifts the register value one bit to the right on every clock cycle. But it includes the `rst` input for setting the register to its initial value (The one set in their Init top parameter)
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-01.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-rst-01.svg)  
 
 ### Verilog implementation
 
