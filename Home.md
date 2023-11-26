@@ -1548,11 +1548,9 @@ More information about these blocks in the following links:
 
 ### Implementation 2
 
-TODO
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-rst block** is implemented connecting two [system DFF with reset](https://github.com/FPGAwars/iceFF/wiki#system-dff) in cascade. This implementation is **equivalent** to the other two previous implementations
 
-This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented connecting two [system DFF with reset](https://github.com/FPGAwars/iceFF/wiki#system-dff) in cascade. This implementation is **equivalent** to the other two previous implementations
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-04.png)
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-04.png)
 
 
 -------
