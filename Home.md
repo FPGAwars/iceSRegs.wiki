@@ -1391,9 +1391,7 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 The **SLR register** shifts its value one bit to the **left** or to the **right** depending on the input `lr`. All the flavours have two arrows, one pointing to the left and the other pointing to the right. In this figure the 8 flavours for the **2-bits Shift Left Right register** are shown:
 
-TODO
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-01.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-01.png)  
 
 TODO
 
