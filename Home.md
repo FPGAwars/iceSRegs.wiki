@@ -1458,11 +1458,9 @@ The code is generic for an N-bits System shift left right register. The only dif
 
 ### Implementation 1: System register and combinational shift and right blocks
 
-TODO
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR block** is implemented from a **2-bits system registers**, a **Combintional Shift right block**, a **Combintional Shift left block** and a 2-bits 2-1 multiplexer
 
-This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR block** is implemented from a **2-bits system registers** and a **Combintional Shift right block**
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-03.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-03.png)  
 
 More information about these blocks in the following links:
 
@@ -1470,6 +1468,8 @@ More information about these blocks in the following links:
 * **IceReg** collection: [system registers](https://github.com/FPGAwars/iceRegs/wiki#system-registers)
 
 ### Implementation 2: System DFF in cascade
+
+TODO
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR block** is implemented connecting two [system DFF](https://github.com/FPGAwars/iceFF/wiki#system-dff) in cascade. This implementation is **equivalent** to the other two previous implementations
 
