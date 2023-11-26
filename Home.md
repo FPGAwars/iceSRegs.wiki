@@ -1455,7 +1455,7 @@ assign q = qi;
 
 The code is generic for an N-bits System shift left right register. The only difference is the value of the N parameter and the size of the ports in the Icestudio block
 
-### Implementation 1: System register and combinational shift right block
+### Implementation 1: System register and combinational shift and right block
 
 TODO
 
