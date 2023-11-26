@@ -85,6 +85,7 @@
   * [System Shift Left Right Register (Sys-SLR)](#system-shift-left-right-registers-sys-slr)  
   * [Verilog implementation](#verilog-implementation-16)  
   * [Implementation 1: System register and combinational shift and right block](#implementation-1-system-register-and-combinational-shift-and-right-blocks)  
+  * [Implementation 2: System DFF in cascade](#implementation-2-system-dff-in-cascade-1)  
 
 # Introduction
 
