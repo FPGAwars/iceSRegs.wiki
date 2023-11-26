@@ -1411,5 +1411,9 @@ That is the reason why **the main implementation** of these register is done in 
 
 If you just want to use the system shift registers for your projects, **it is recommended the verilog implementation** (the default). For education purposes you can study and modify the other implementation (block implementations)
 
+### Verilog implementation
+
+TODO
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
