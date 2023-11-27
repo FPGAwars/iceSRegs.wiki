@@ -1567,18 +1567,15 @@ The `load` signal has the highest priority. When it is active (1), the register 
 
 This is the verilog implementation of the 3-bits Sys-SLR-ld block
 
-TODO
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-02.png)  
-
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-ld-02.png)  
 
 The verilog code is shown below:
 
 ```verilog
-//-- Generic Shift Right
-//-- System register with reset
+//-- Generic Shift Left/Right
+//-- System register with load
 //-- Number of bits
-localparam N = 3;
+localparam N = 2;
 
 //-- Initial value
 reg [N-1:0] qi = INI;
@@ -1586,18 +1583,30 @@ reg [N-1:0] qi = INI;
 always @(posedge clk)
 begin
 
-  //-- Load
-  if (load==1)
-    //-- Capture the value
-    qi <= d;  
+  //- Load (high priority)
+  if (load == 1)
+  
+    //-- load value fro din
+    qi <= din;
+    
+  //-- No load
   else
-    //-- Shift to the right
-    qi <= {sin,q[N-1:1]};
+    if (lr == 0)
+      //-- Shift to the right
+      qi <= {MSB_i,qi[N-1:1]};
+
+    //-- lr == 1    
+    else
+      //-- Shift to the left
+      qi <= {q[N-2:0], lsb_i};
 end
 
 //-- Serial out: 
-//-- It is the least significant bit
-assign sout = qi[0];
+//-- Least significant bit
+assign lsb_o = qi[0];
+
+//-- most significant bit
+assign MSB_o = qi[N-1];
 
 //-- Paralell out
 assign q = qi;
