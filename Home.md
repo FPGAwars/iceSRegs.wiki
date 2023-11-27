@@ -1642,5 +1642,84 @@ The `load` signal is connected directly to the `load` input of the Systems DFFs.
 
 This implementation is **equivalent** to the other two previous implementations
 
+## System Shift Left Right Registers with load and reset (Sys-SLR-ld-rst)  
+
+TODO
+
+The **System Shift Right register** with **load** and **reset** (Sys-SR-ld-rst) works exactly the same as the Sys-SR-ld: it shifts the register value one bit to the right on every clock cycle, and it loads the external values. In addition, it includes the **reset** input that set the register to its initial value 
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-01.png) 
+
+The `reset` signal has the **highest priority**. Then the `load` signal and finally the shifting. The shifting is done on every clock cycle only done when `load` and `rst` are NOT active (0)
+
+### Verilog implementation
+
+This is the verilog implementation of the 3-bits Sys-SR-ld-rst block
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-rst-02.png)  
+
+
+The verilog code is shown below:
+
+```verilog
+//-- Generic Shift Right
+//-- System register with reset
+//-- Number of bits
+localparam N = 3;
+
+//-- Initial value
+reg [N-1:0] qi = INI;
+
+always @(posedge clk)
+begin
+
+  //-- reset
+  if (rst==1)
+    qi <= INI;
+
+  else 
+    //-- Load
+    if (load==1)
+      //-- Capture the value
+      qi <= d;  
+    else
+      //-- Shift to the right
+      qi <= {sin,q[N-1:1]};
+end
+
+//-- Serial out: 
+//-- It is the least significant bit
+assign sout = qi[0];
+
+//-- Paralell out
+assign q = qi;
+``` 
+
+It can be seen that `reset` has the highest priority: it is the first condition checked. If not active, then the `load` is checked. And finally, the shifting is performed
+
+### Implementation 1
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-ld-rst block** is implemented from a **2-bits system registers with reset** a **Combintional Shift right block** and a 2-bits **2-1 Mux**
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-rst-03.png)  
+
+The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: eigher the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
+
+More information about these blocks in the following links:
+
+* **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
+* **IceReg** collection: [system registers](https://github.com/FPGAwars/iceRegs/wiki#system-registers)
+* **IceMux** collection: [Muxes](https://github.com/FPGAwars/iceMux/wiki#multiplexers)  
+
+### Implementation 2
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-ld-rst block** is implemented connecting two [system DFFs with load and reset](https://github.com/FPGAwars/iceRegs/wiki#registers-with-reset-and-load-input) in cascade
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-rst-04.png)
+
+The `load` and `reset` signals are connected directly to the `load` and `reset` input of the Systems DFFs. They can eigher load the value from their `si` input (when load is 0) or from their `d` input when `load` is 1
+
+This implementation is **equivalent** to the other two previous implementations
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
