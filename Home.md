@@ -1741,5 +1741,78 @@ This implementation is **equivalent** to the other two previous implementations
 
 ## Standard Shift Left Right Register (SLR)
 
+TODO
+
+The **SR register** shifts its value one bit to the **right**. All the flavours have an arrow pointing to the right at the top. In this figure the 8 flavours for the **2-bits Shift Right register** are shown:
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-01.png)  
+
+## System Shift Right Registers (Sys-SR)
+
+The **system shift right register** (Sys-SR) shifts its N-bits value one bit to the **right** on **every clock cycle**. Therefore, this component is all the time Shifting to the right, at the system clock frecuency (very fast)
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-01.png)
+
+The Most significant bit (MSb) is read from the **si** (serial input) signal and the Least significant bit (lsb) is output to the **so** pin. The top blue arrow indicates the direction of the shift: to the right
+
+An N-bits system right register is implemented by connecting **N flip-flops in cascade**.  If we want to implement for example an 8-bit shift register to the right in Icestudio, we need to place 8 system flip-flops in a row and connect the output of one flip-flop to the input of the next one. This operation is very simple and easy but **it does not scale well**. If we want to expand it to a 32-bit shift register, for example, we need to add and connect 24 more flip-flops... it is time consuming
+
+That is the reason why **the main implementation** of these register is done in **verilog**. But for shift registers with few bits you will find two more equivalent implementations using Icestudio blocks:
+
+* **Implementation 1**: It uses system registers (sys-regs) and a combinational shift to the right block
+* **Implementation 2**: It uses system flip-flops (sys-DFF) connected in cascade
+
+If you just want to use the system shift registers for your projects, it is recommended the verilog implementation (the default). For education purposes you can study and modify the other implementation (block implementations)
+
+### Verilog implementation
+
+This is the verilog implementation of the 2-bits Sys-SR block
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-02.png)
+
+The verilog code is shown below:
+
+```verilog
+//-- Generic Shift Right
+//-- System register
+//-- Number of bits
+localparam N = 2;
+
+//-- Initial value
+reg [N-1:0] qi = INI;
+
+always @(posedge clk)
+begin
+  //-- Shift to the right
+  qi <= {sin,q[N-1:1]};
+end
+
+//-- Serial out: 
+//-- It is the least significant bit
+assign sout = qi[0];
+
+//-- Paralell out
+assign q = qi;
+```
+
+The code is generic for an N-bits System shift right register. The only difference is the value of the N parameter and the size of the ports in the Icestudio block
+
+### Implementation 1: System register and combinational shift right block
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR block** is implemented from a **2-bits system registers** and a **Combintional Shift right block**
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-03.png)  
+
+More information about these blocks in the following links:
+
+* **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
+* **IceReg** collection: [system registers](https://github.com/FPGAwars/iceRegs/wiki#system-registers)
+
+### Implementation 2: System DFF in cascade
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR block** is implemented connecting two [system DFF](https://github.com/FPGAwars/iceFF/wiki#system-dff) in cascade. This implementation is **equivalent** to the other two previous implementations
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-04.png)  
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
