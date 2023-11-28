@@ -96,6 +96,7 @@
     * [Implementation 2](#implementation-2-16)  
   * [System Shift left Right registers with load and reset (Sys-SLR-ld-rst)](#system-shift-left-right-registers-with-load-and-reset-sys-slr-ld-rst)  
     * [Verilog implementation](#verilog-implementation-19)  
+    * [Implementation 1](#implementation-1-17)  
 
 # Introduction
 
@@ -1554,8 +1555,6 @@ More information about these blocks in the following links:
 
 ### Implementation 2
 
-TODO
-
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-rst block** is implemented connecting two [system DFF with reset](https://github.com/FPGAwars/iceFF/wiki#system-dff) in cascade. This implementation is **equivalent** to the other two previous implementations
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-04.png)
@@ -1622,7 +1621,7 @@ It can be seen that `load` has the highest priority: it is the first condition c
 
 ### Implementation 1
 
-This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented from a **2-bits system registers** a **Combintional Shift right block** and a 2-bits **2-1 Mux**
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented from a **2-bits system registers**  a **Combintional Shift right block**, a **Combintional Shift left block** and a 2-bits 2-1 multiplexer
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-03.png)
 
@@ -1716,9 +1715,7 @@ It can be seen that `reset` has the highest priority: it is the first condition 
 
 ### Implementation 1
 
-TODO
-
-This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-ld-rst block** is implemented from a **2-bits system registers with reset** a **Combintional Shift right block** and a 2-bits **2-1 Mux**
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-ld-rst block** is implemented from a **2-bits system registers with load and reset**  a **Combintional Shift right block**, a **Combintional Shift left block** and a 2-bits 2-1 multiplexer
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-ld-rst-03.png)  
 
@@ -1731,6 +1728,8 @@ More information about these blocks in the following links:
 * **IceMux** collection: [Muxes](https://github.com/FPGAwars/iceMux/wiki#multiplexers)  
 
 ### Implementation 2
+
+TODO
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-ld-rst block** is implemented connecting two [system DFFs with load and reset](https://github.com/FPGAwars/iceRegs/wiki#registers-with-reset-and-load-input) in cascade
 
