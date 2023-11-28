@@ -1797,11 +1797,9 @@ assign q = qi;
 
 ### Implementation 1  
 
-TODO
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SLR block** is implemented from a **2-bits register with load** a **Combintional Shift right block**, a **Combintional Shift left block** and a 2-bits 2-1 multiplexer
 
-This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR block** is implemented from a **2-bits register with load** and a **Combintional Shift right block**. The shift input is connected to the register's load input
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-04.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-03.png)  
 
 More information about these blocks in the following links:
 
@@ -1809,6 +1807,8 @@ More information about these blocks in the following links:
 * **IceReg** collection: [Registers](https://github.com/FPGAwars/iceRegs/wiki#registers-with-load-input)
 
 ### Implementation 2  
+
+TODO
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR block** is implemented connecting two [DFFs](https://github.com/FPGAwars/iceFF/wiki#dff) in cascade. This implementation is **equivalent** to the other two previous implementations
 
