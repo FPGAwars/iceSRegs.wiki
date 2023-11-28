@@ -97,6 +97,7 @@
   * [System Shift left Right registers with load and reset (Sys-SLR-ld-rst)](#system-shift-left-right-registers-with-load-and-reset-sys-slr-ld-rst)  
     * [Verilog implementation](#verilog-implementation-19)  
     * [Implementation 1](#implementation-1-17)  
+    * [Implementation 2](#implementation-2-17)   
 
 # Introduction
 
