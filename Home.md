@@ -1810,11 +1810,9 @@ More information about these blocks in the following links:
 
 ### Implementation 2  
 
-TODO
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SLR block** is implemented connecting two [DFFs](https://github.com/FPGAwars/iceFF/wiki#dff) in cascade. This implementation is **equivalent** to the other two previous implementations
 
-This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR block** is implemented connecting two [DFFs](https://github.com/FPGAwars/iceFF/wiki#dff) in cascade. This implementation is **equivalent** to the other two previous implementations
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-05.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-04.png)  
 
 
 -------
