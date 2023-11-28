@@ -102,6 +102,7 @@
   * [Verilog implementation](#verilog-implementation-20)  
   * [Implementation 1](#implementation-1-18)  
   * [Implementation 2](#implementation-2-18)  
+* [Standar Shift Left Right register (SLR-rst)](#standard-shift-left-right-register-with-reset-slr-rst)  
 
 # Introduction
 
