@@ -1752,19 +1752,18 @@ When shifting to the right (lr=1), the Most significant bit (MSB) is read from t
 
 ### Verilog implementation
 
-TODO
+This is the verilog implementation of the 2-bits SLR block
 
-This is the verilog implementation of the 2-bits SR block
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-03.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-02.png)  
 
 
 The verilog code is shown below:
 
 ```verilog
-//-- Generic Shift Right register
+//-- Generic Shift Left/Right
+//-- System register
 //-- Number of bits
-localparam N = 3;
+localparam N = 2;
 
 //-- Initial value
 reg [N-1:0] qi = INI;
@@ -1772,23 +1771,33 @@ reg [N-1:0] qi = INI;
 always @(posedge clk)
 begin
 
-  //-- Shift to the right when the
-  //-- shift iput is 1
-  if (shift == 1)
+  //-- Shift left/right
+  if (shift)
 
-    //-- Shift to the right
-    qi <= {sin,qi[N-1:1]};
+    if (lr == 0)
+      //-- Shift to the right
+      qi <= {MSB_i,qi[N-1:1]};
+
+    //-- lr == 1    
+    else
+      //-- Shift to the left
+      qi <= {qi[N-2:0], lsb_i};
 end
 
 //-- Serial out: 
-//-- It is the least significant bit
-assign sout = qi[0];
+//-- Least significant bit
+assign lsb_o = qi[0];
+
+//-- most significant bit
+assign MSB_o = qi[N-1];
 
 //-- Paralell out
 assign q = qi;
 ```
 
 ### Implementation 1  
+
+TODO
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR block** is implemented from a **2-bits register with load** and a **Combintional Shift right block**. The shift input is connected to the register's load input
 
