@@ -95,6 +95,7 @@
     * [Implementation 1](#implementation-1-16)  
     * [Implementation 2](#implementation-2-16)  
   * [System Shift left Right registers with load and reset (Sys-SLR-ld-rst)](#system-shift-left-right-registers-with-load-and-reset-sys-slr-ld-rst)  
+    * []()  
 
 # Introduction
 
@@ -1645,15 +1646,15 @@ This implementation is **equivalent** to the other two previous implementations
 
 ## System Shift Left Right Registers with load and reset (Sys-SLR-ld-rst)  
 
-TODO
-
 The **System Shift Right register** with **load** and **reset** (Sys-SR-ld-rst) works exactly the same as the Sys-SR-ld: it shifts the register value one bit to the right on every clock cycle, and it loads the external values. In addition, it includes the **reset** input that set the register to its initial value 
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-01.png) 
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-ld-rst-01.svg) 
 
 The `reset` signal has the **highest priority**. Then the `load` signal and finally the shifting. The shifting is done on every clock cycle only done when `load` and `rst` are NOT active (0)
 
 ### Verilog implementation
+
+TODO
 
 This is the verilog implementation of the 3-bits Sys-SR-ld-rst block
 
