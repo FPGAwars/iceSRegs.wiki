@@ -1738,5 +1738,7 @@ The `load` and `reset` signals are connected directly to the `load` and `reset` 
 
 This implementation is **equivalent** to the other two previous implementations
 
+## Standard Shift Left Right Register (SLR)
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
