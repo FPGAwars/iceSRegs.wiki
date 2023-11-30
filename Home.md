@@ -107,6 +107,7 @@
   * [Implementation 1](#implementation-1-19)  
   * [Implementation 2](#implementation-2-19)  
 * [Standard Shift Left Right register with load (SLR-ld)](#standard-shift-left-right-register-with-load-slr-ld)  
+  * [Verilog implementation](#verilog-implementation-22)  
 
 # Introduction
 
