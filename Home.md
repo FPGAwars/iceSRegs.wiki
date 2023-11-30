@@ -2052,11 +2052,9 @@ This implementation shows clearly the signals priority: the high priority por th
 
 ### Implementation 1
 
-TODO
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SLR-ld block** is implemented from a **2-bits registers** a **Combintional Shift right block**, a **Combintional Shift left block** and a 2-bits 2-1 multiplexer
 
-This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-ld block** is implemented from a **2-bits registers** a **Combintional Shift right block** and a **2-1 Mux** 
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-rst-03.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-ld-rst-03.png)  
 
 More information about these blocks in the following links:
 
@@ -2065,6 +2063,8 @@ More information about these blocks in the following links:
 * **IceMux** collection: [Mux 2-1](https://github.com/FPGAwars/iceMux/wiki#mux-2-1) 
 
 ### Implementation 2
+
+TODO
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-ld-rst block** is implemented connecting two [DFFs](https://github.com/FPGAwars/iceFF/wiki#dff) with reset in cascade with two [2-1 Muxex](https://github.com/FPGAwars/iceMux/wiki#mux-2-1). This implementation is **equivalent** to the other two previous implementations
 
