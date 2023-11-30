@@ -110,6 +110,7 @@
   * [Verilog implementation](#verilog-implementation-22)  
   * [Implementation 1](#implementation-1-20)  
   * [Implementation 2](#implementation-2-20)  
+* [Standard Shift Left Right register with load and reset](#standard-shift-left-right-register-with-load-and-reset-slr-ld-rst)  
 
 # Introduction
 
