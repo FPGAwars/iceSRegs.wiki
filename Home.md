@@ -1981,15 +1981,15 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 ## Standard Shift Left Right Register with load and reset (SLR-ld-rst)  
 
-TODO
+The **Shift Left Right register** with **load** and **reset**  (SLR-ld-rst) works exactly the same as the SLR-ld, but it includes the `reset` input for restoring the initial value
 
-The **Shift Right register** with **load** and **reset**  (SR-ld-rst) works exactly the same as the SR-ld, but it includes the `reset` input for restoring the initial value
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-rst-01.png) 
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-ld-rst-01.svg) 
 
 The `reset` signal has the highest priority. When it is active (1), the register loads its initial value. The `load` signal has the next priority. It only works if `reset` is not active. Finally, the less priority is for the `shift` signal. It only works if both `reset` and `load` are inactive
 
 ### Verilog implementation
+
+TODO
 
 This is the verilog implementation of the 2-bits SR-ld-rst block
 
