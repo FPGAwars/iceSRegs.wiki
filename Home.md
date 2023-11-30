@@ -1817,13 +1817,15 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 ## Standard Shift Left Right Register with reset (SLR-rst)
 
-TODO
+The **Shift Left Right register** with **reset** (SLR-rst) works exactly the same as the SLR: it shifts the register value one bit to the left or right when the `shift` input is 1. But it includes the `rst` input for setting the register to its initial value (The one set in their Init top parameter)
 
-The **Shift Right register** with **reset** (SR-rst) works exactly the same as the SR: it shifts the register value one bit to the right when the `shift` input is 1. But it includes the `rst` input for setting the register to its initial value (The one set in their Init top parameter)
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-rst-01.svg)  
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-rst-01.png)  
+When shifting to the right (lr=1), the Most significant bit (MSB) is read from the `MSB` input. When shifting to the left (lr=0) the Least significant bit (lsb) is read from the `lsb` input. The top blue arrows indicate that this register can perform shifts in both directions
 
 ### Verilog implementation
+
+TODO
 
 This is the verilog implementation of the 2-bits SR-rst block
 
