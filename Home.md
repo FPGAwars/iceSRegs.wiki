@@ -1826,17 +1826,15 @@ When shifting to the right (lr=1), the Most significant bit (MSB) is read from t
 
 ### Verilog implementation
 
-TODO
+This is the verilog implementation of the 2-bits SLR-rst block
 
-This is the verilog implementation of the 2-bits SR-rst block
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-rst-02.png)
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-rst-02.png)
 
 The verilog code is shown below:
 
 ```verilog
-//-- Generic Shift Right register
-//-- With reset input
+//-- Generic Shift Left/Right
+//-- register with reset
 //-- Number of bits
 localparam N = 2;
 
@@ -1850,18 +1848,28 @@ begin
   if (rst == 1)
     qi <= INI;
     
+  //-- No reset
   else
-    //-- Shift to the right when the
-    //-- shift iput is 1
-    if (shift == 1)
 
-      //-- Shift to the right
-      qi <= {sin,qi[N-1:1]};
+    //-- Shift left/right
+    if (shift)
+
+      if (lr == 0)
+        //-- Shift to the right
+        qi <= {MSB_i,qi[N-1:1]};
+
+      //-- lr == 1    
+      else
+        //-- Shift to the left
+        qi <= {qi[N-2:0], lsb_i};
 end
 
 //-- Serial out: 
-//-- It is the least significant bit
-assign sout = qi[0];
+//-- Least significant bit
+assign lsb_o = qi[0];
+
+//-- most significant bit
+assign MSB_o = qi[N-1];
 
 //-- Paralell out
 assign q = qi;
@@ -1870,6 +1878,8 @@ assign q = qi;
 The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value. If `reset` is 0 then the `shift` inut is checked. It will shift to the right if it is set (and reset is `0`) 
 
 ### Implementation 1
+
+TODO
 
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-rst block** is implemented from a **2-bits registers with reset** and a **Combintional Shift right block**
 
