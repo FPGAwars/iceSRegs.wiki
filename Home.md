@@ -102,7 +102,7 @@
   * [Verilog implementation](#verilog-implementation-20)  
   * [Implementation 1](#implementation-1-18)  
   * [Implementation 2](#implementation-2-18)  
-* [Standar Shift Left Right register (SLR-rst)](#standard-shift-left-right-register-with-reset-slr-rst)  ç
+* [Standar Shift Left Right register (SLR-rst)](#standard-shift-left-right-register-with-reset-slr-rst)  
   * [Verilog implementation](#verilog-implementation-21)  
   * [Implementation 1](#implementation-1-19)  
   * [Implementation 2](#implementation-2-19)  
@@ -1978,6 +1978,82 @@ More information about these blocks in the following links:
 This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SLR-ld block** is implemented connecting two [DFFs](https://github.com/FPGAwars/iceFF/wiki#dff) in cascade with two [2-1 Muxex](https://github.com/FPGAwars/iceMux/wiki#mux-2-1). This implementation is **equivalent** to the other two previous implementations
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-ld-04.png)
+
+## Standard Shift Left Right Register with load and reset (SLR-ld-rst)  
+
+TODO
+
+The **Shift Right register** with **load** and **reset**  (SR-ld-rst) works exactly the same as the SR-ld, but it includes the `reset` input for restoring the initial value
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-rst-01.png) 
+
+The `reset` signal has the highest priority. When it is active (1), the register loads its initial value. The `load` signal has the next priority. It only works if `reset` is not active. Finally, the less priority is for the `shift` signal. It only works if both `reset` and `load` are inactive
+
+### Verilog implementation
+
+This is the verilog implementation of the 2-bits SR-ld-rst block
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-rst-02.png)
+
+The verilog code is shown below:
+
+```verilog
+//-- Generic Shift Right register
+//-- With load and reset input
+//-- Number of bits
+localparam N = 2;
+
+//-- Initial value
+reg [N-1:0] qi = INI;
+
+always @(posedge clk)
+begin
+
+  //-- Reset has the higher priority
+  if (rst == 1)
+    qi <= INI;
+    
+  else 
+    //-- Load
+    if (load == 1)
+      qi <= din[1:0];
+    
+    else
+      //-- Shift to the right when the
+      //-- shift input is 1
+      if (shift == 1)
+
+        //-- Shift to the right
+        qi <= {sin,qi[N-1:1]};
+end
+
+//-- Serial out: 
+//-- It is the least significant bit
+assign sout = qi[0];
+
+//-- Paralell out
+assign q = qi;
+```
+
+This implementation shows clearly the signals priority: the high priority por the `reset` signal, then `load` and `shift` with the lowest priority
+
+### Implementation 1
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-ld block** is implemented from a **2-bits registers** a **Combintional Shift right block** and a **2-1 Mux** 
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-rst-03.png)  
+
+More information about these blocks in the following links:
+
+* **Iceswires** collection: [Combinational Shift block](https://github.com/FPGAwars/iceWires/wiki#shift-blocks)  
+* **IceReg** collection: [Registers](https://github.com/FPGAwars/iceRegs/wiki#registers-with-reset-and-load-input)  
+* **IceMux** collection: [Mux 2-1](https://github.com/FPGAwars/iceMux/wiki#mux-2-1) 
+
+### Implementation 2
+
+This is an implementaion using only Icestudio blocks (no verilog code). The **2 bits SR-ld-rst block** is implemented connecting two [DFFs](https://github.com/FPGAwars/iceFF/wiki#dff) with reset in cascade with two [2-1 Muxex](https://github.com/FPGAwars/iceMux/wiki#mux-2-1). This implementation is **equivalent** to the other two previous implementations
+
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-rst-04.png)
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
