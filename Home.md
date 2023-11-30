@@ -1899,15 +1899,15 @@ This is an implementaion using only Icestudio blocks (no verilog code). The **2 
 
 ## Standard Shift Left Right Register with load (SLR-ld)  
 
-TODO
+The **Shift Left Right register** with **load** (SLR-ld) works exactly the same as the SLR: it shifts the register value one bit to the left or right when the `shift` input is set. But it includes the `load` input for loading the external value located in its data input (`d`) (It is also called parallel input)  
 
-The **Shift Right register** with **load** (SR-ld) works exactly the same as the SR: it shifts the register value one bit to the right when the `shift` input is set. But it includes the `load` input for loading the external value located in its data input (`d`) (It is also called parallel input)  
-
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-01.png) 
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-ld-01.svg) 
 
 The `load` signal has the highest priority. When it is active (1), the register does not perform the shifting. The shifting is done when the `shift` input is 1 and the `load` is NOT active (0)
 
 ### Verilog implementation
+
+TODO
 
 This is the verilog implementation of the 2-bits SR-ld block
 
