@@ -310,7 +310,7 @@ Implementation of an 2-bits unary counter that counts from 0 (00) to 3 (11) and 
 
 When the reset signal is set, the counter loads its initial `00` value
 
-This is the circuit. It is implemented using an 2-bits System shift right register with reset. The initial value is `00`
+This is the circuit. It is implemented using a 2-bits System shift right register with reset. The initial value is `00`
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-06.png)  
 
