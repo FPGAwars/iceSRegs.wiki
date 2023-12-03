@@ -160,7 +160,7 @@ That is the reason why **the main implementation** of these register is done in 
 * **Implementation 1**: It uses system registers (sys-regs) and a combinational shift to the right block
 * **Implementation 2**: It uses system flip-flops (sys-DFF) connected in cascade
 
-If you just want to use the system shift registers for your projects, it is recommended the verilog implementation (the default). For education purposes you can study and modify the other implementation (block implementations)
+If you just want to use the system shift registers for your projects, it is recommended the verilog implementation (the default). For education purposes you can study and modify the other implementations (block implementations)
 
 ### Verilog implementation
 
