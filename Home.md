@@ -397,7 +397,7 @@ This implementation is **equivalent** to the other two previous implementations
 
 A typical application of the shift registers is to convert a number of N-bits (N bits in paralell) to serial. It is used for implementing **Synchronous/asyncronous serial transmitters** (Serial port, I2C bus, SPI...)
 
-In this example, two 3-bit values are converted into to serial by sifthing to the right. The first value is loaded on cycle 1 and the next on cycle 4. The evolution of the register data and its `load` signal is shown on the following chronogram. The values converted to serial are `101` and `111`:
+In this example, two 3-bit values are converted to serial by sifthing to the right. The first value is loaded on cycle 1 and the next on cycle 4. The evolution of the register data and its `load` signal is shown on the following chronogram. The values converted to serial are `101` and `111`:
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-05.png)
 
