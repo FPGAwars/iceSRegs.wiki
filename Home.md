@@ -137,7 +137,7 @@ The Shift Registers behave like normal registers: They **store** N-bits of infor
 * **Shift to the right**, **Shift to the left** and **Shift to the left/right** (l/r input)
 * **System Shift Registers** and **standard shift registers** (shift input)
 * With or without **load** input. These register can load a value and shift it to the left or to the right
-* with or without **reset input**. The reset input stores the default/init value
+* With or without **reset input**. The reset input stores the default/init value
 
 # Shift Right registers (SR)
 
