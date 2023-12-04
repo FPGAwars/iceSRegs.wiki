@@ -1006,7 +1006,7 @@ The **System Shift Left register** with **load** (Sys-SL-ld) works exactly the s
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-ld-01.svg) 
 
-The `load` signal has the highest priority. When it is active (1), the register does not perform the shifting. The shifting is done on every clock cycle only done when `load` is NOT active (0)
+The `load` signal has the highest priority. When it is active (1), the register does not perform the shifting. The shifting is done on every clock cycle when `load` is NOT active (0)
 
 ### Verilog implementation
 
