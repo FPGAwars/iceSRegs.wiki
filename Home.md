@@ -664,7 +664,7 @@ The `reset` signal has the higest priority. When `reset` is `1`, the regiter is 
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SR-rst block** is implemented from a **2-bits registers with reset** and a **Combintional Shift right block**
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SR-rst block** is implemented from a **2-bits registers with load and reset** and a **Combintional Shift right block**
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-rst-03.png)  
 
