@@ -1563,7 +1563,7 @@ The `reset` signal has the highest priority. When `reset` is `1`, the register i
 
 This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-ld block** is implemented from a **2-bits system register**, a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-ld-03.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-rst-03.png)  
 
 More information about these blocks in the following links:
 
@@ -1574,7 +1574,7 @@ More information about these blocks in the following links:
 
 This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-rst block** is implemented connecting two [system DFF](https://github.com/FPGAwars/iceFF/wiki#system-dff) in cascade. This implementation is **equivalent** to the other two previous implementations
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-04.png)
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-rst-04.png)
 
 ## System Shift Left Right Registers with load (Sys-SLR-ld)  
 
