@@ -429,7 +429,7 @@ Initially the rx register has the value 000. It receives the serial bits. On cyc
 
 The serial transmisión is performed by two 3-bit system shift right registers in cascade, initialized with the values 1 and 2. These two registers are equivalent to one 6-bit system shift right register
 
-The serial bits enter into a **3-bits system shift right register with load** though its serial input (`si`). As the load input is not used, , this register is equivalent to a system shift right register
+The serial bits enter into a **3-bits system shift right register with load** though its serial input (`si`). As the load input is not used, this register is equivalent to a system shift right register
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-10.png)  
 
