@@ -660,7 +660,7 @@ assign sout = qi[0];
 assign q = qi;
 ```
 
-The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value. If `reset` is 0 then the `shift` inut is checked. It will shift to the right if it is set (and reset is `0`) 
+The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value. If `reset` is 0 then the `shift` input is checked. It will shift to the right if it is set (and reset is `0`) 
 
 ### Implementation 1
 
@@ -1257,7 +1257,7 @@ assign sout = qi[N-1];
 assign q = qi;
 ```
 
-The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value. If `reset` is 0 then the `shift` inut is checked. It will shift to the right if it is set (and reset is `0`) 
+The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value. If `reset` is 0 then the `shift` input is checked. It will shift to the right if it is set (and reset is `0`) 
 
 ### Implementation 1
 
@@ -1885,7 +1885,7 @@ assign MSB_o = qi[N-1];
 assign q = qi;
 ```
 
-The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value. If `reset` is 0 then the `shift` inut is checked. It will shift to the right if it is set (and reset is `0`) 
+The `reset` signal has the higest priority. When `reset` is `1`, the regiter is loaded with its initial value. If `reset` is 0 then the `shift` input is checked. It will shift to the right if it is set (and reset is `0`) 
 
 ### Implementation 1
 
