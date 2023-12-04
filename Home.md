@@ -375,7 +375,7 @@ This is an implementation using only Icestudio blocks (no verilog code). The **2
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-03.png)
 
-The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: eigher the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
+The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: either the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
 
 More information about these blocks in the following links:
 
@@ -526,7 +526,7 @@ This is an implementation using only Icestudio blocks (no verilog code). The **2
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-rst-03.png)  
 
-The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: eigher the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
+The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: either the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
 
 More information about these blocks in the following links:
 
@@ -540,7 +540,7 @@ This is an implementation using only Icestudio blocks (no verilog code). The **2
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-rst-04.png)
 
-The `load` and `reset` signals are connected directly to the `load` and `reset` input of the Systems DFFs. They can eigher load the value from their `si` input (when load is 0) or from their `d` input when `load` is 1
+The `load` and `reset` signals are connected directly to the `load` and `reset` input of the Systems DFFs. They can either load the value from their `si` input (when load is 0) or from their `d` input when `load` is 1
 
 This implementation is **equivalent** to the other two previous implementations
 
@@ -1053,7 +1053,7 @@ This is an implementation using only Icestudio blocks (no verilog code). The **2
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-ld-03.png)
 
-The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: eigher the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
+The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: either the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
 
 More information about these blocks in the following links:
 
@@ -1067,7 +1067,7 @@ This is an implementation using only Icestudio blocks (no verilog code). The **2
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-ld-04.png)
 
-The `load` signal is connected directly to the `load` input of the Systems DFFs. They can eigher load the value from their `si` input (when load is 0) or from their `d` input when `load` is 1
+The `load` signal is connected directly to the `load` input of the Systems DFFs. They can either load the value from their `si` input (when load is 0) or from their `d` input when `load` is 1
 
 This implementation is **equivalent** to the other two previous implementations
 
@@ -1129,7 +1129,7 @@ This is an implementation using only Icestudio blocks (no verilog code). The **2
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-ld-rst-03.png)  
 
-The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: eigher the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
+The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: either the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
 
 More information about these blocks in the following links:
 
@@ -1143,7 +1143,7 @@ This is an implementation using only Icestudio blocks (no verilog code). The **2
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-ld-rst-04.png)
 
-The `load` and `reset` signals are connected directly to the `load` and `reset` input of the Systems DFFs. They can eigher load the value from their `si` input (when load is 0) or from their `d` input when `load` is 1
+The `load` and `reset` signals are connected directly to the `load` and `reset` input of the Systems DFFs. They can either load the value from their `si` input (when load is 0) or from their `d` input when `load` is 1
 
 This implementation is **equivalent** to the other two previous implementations
 
@@ -1642,7 +1642,7 @@ This is an implementation using only Icestudio blocks (no verilog code). The **2
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-03.png)
 
-The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: eigher the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
+The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: either the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
 
 More information about these blocks in the following links:
 
@@ -1656,7 +1656,7 @@ This is an implementation using only Icestudio blocks (no verilog code). The **2
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-ld-04.png)
 
-The `load` signal is connected directly to the `load` input of the Systems DFFs. They can eigher load the value from their `si` input (when load is 0) or from their `d` input when `load` is 1
+The `load` signal is connected directly to the `load` input of the Systems DFFs. They can either load the value from their `si` input (when load is 0) or from their `d` input when `load` is 1
 
 This implementation is **equivalent** to the other two previous implementations
 
@@ -1736,7 +1736,7 @@ This is an implementation using only Icestudio blocks (no verilog code). The **2
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-ld-rst-03.png)  
 
-The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: eigher the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
+The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: either the external data or the shifted value. This seleccion is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
 
 More information about these blocks in the following links:
 
@@ -1750,7 +1750,7 @@ This is an implementation using only Icestudio blocks (no verilog code). The **2
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-rst-04.png)
 
-The `load` and `reset` signals are connected directly to the `load` and `reset` input of the Systems DFFs. They can eigher load the value from their `si` input (when load is 0) or from their `d` input when `load` is 1
+The `load` and `reset` signals are connected directly to the `load` and `reset` input of the Systems DFFs. They can either load the value from their `si` input (when load is 0) or from their `d` input when `load` is 1
 
 This implementation is **equivalent** to the other two previous implementations
 
