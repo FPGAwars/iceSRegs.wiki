@@ -1431,7 +1431,7 @@ The **system shift left right register** (Sys-SLR) shifts its N-bits value one b
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-01.svg)
 
-When shifting to the right (lr=1), the Most significant bit (MSB) is read from the `MSB` input. When shifting to the left (lr=0) the Least significant bit (lsb) is read from the `lsb` input. The top blue arrows indicate that this register can perform shifts in both directions
+When shifting to the right (lr=0), the Most significant bit (MSB) is read from the `MSB` input. When shifting to the left (lr=0) the Least significant bit (lsb) is read from the `lsb` input. The top blue arrows indicate that this register can perform shifts in both directions
 
 An N-bits system left right register is implemented by connecting **N flip-flops in cascade**.  If we want to implement for example an 8-bit shift register to the left or right in Icestudio, we need to place 8 system flip-flops in a row and connect the output of one flip-flop to the input of the next one, by means of multiplexers. This operation is very simple and easy but **it does not scale well**. If we want to expand it to a 32-bit shift register, for example, we need to add and connect 24 more flip-flops... it is time consuming
 
@@ -1762,7 +1762,7 @@ As the shifting is controlled by the `shift` input, it allows us to shift the da
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-01.svg)
 
-When shifting to the right (lr=1), the Most significant bit (MSB) is read from the `MSB` input. When shifting to the left (lr=0) the Least significant bit (lsb) is read from the `lsb` input. The top blue arrows indicate that this register can perform shifts in both directions
+When shifting to the right (lr=0), the Most significant bit (MSB) is read from the `MSB` input. When shifting to the left (lr=0) the Least significant bit (lsb) is read from the `lsb` input. The top blue arrows indicate that this register can perform shifts in both directions
 
 ### Verilog implementation
 
@@ -1832,7 +1832,7 @@ The **Shift Left Right register** with **reset** (SLR-rst) works exactly the sam
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-rst-01.svg)  
 
-When shifting to the right (lr=1), the Most significant bit (MSB) is read from the `MSB` input. When shifting to the left (lr=0) the Least significant bit (lsb) is read from the `lsb` input. The top blue arrows indicate that this register can perform shifts in both directions
+When shifting to the right (lr=0), the Most significant bit (MSB) is read from the `MSB` input. When shifting to the left (lr=0) the Least significant bit (lsb) is read from the `lsb` input. The top blue arrows indicate that this register can perform shifts in both directions
 
 ### Verilog implementation
 
