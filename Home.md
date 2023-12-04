@@ -197,7 +197,7 @@ The code is generic for an N-bits System shift right register. The only differen
 
 ### Implementation 1: System register and combinational shift right block
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SR block** is implemented from a **2-bits system registers** and a **Combintional Shift right block**
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SR block** is implemented from a **2-bits system registers** and a **Combinational Shift right block**
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-03.png)  
 
@@ -287,7 +287,7 @@ The `reset` signal has the higest priority. When `reset` is `1`, the regiter is 
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented from a **2-bits system registers with reset** and a **Combintional Shift right block**
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented from a **2-bits system registers with reset** and a **Combinational Shift right block**
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-rst-03.png)  
 
@@ -371,7 +371,7 @@ It can be seen that `load` has the highest priority: it is the first condition c
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented from a **2-bits system registers** a **Combintional Shift right block** and a 2-bits **2-1 Mux**
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented from a **2-bits system registers** a **Combinational Shift right block** and a 2-bits **2-1 Mux**
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-03.png)
 
@@ -522,7 +522,7 @@ It can be seen that `reset` has the highest priority: it is the first condition 
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-ld-rst block** is implemented from a **2-bits system registers with reset** a **Combintional Shift right block** and a 2-bits **2-1 Mux**
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-ld-rst block** is implemented from a **2-bits system registers with reset** a **Combinational Shift right block** and a 2-bits **2-1 Mux**
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-rst-03.png)  
 
@@ -592,7 +592,7 @@ assign q = qi;
 
 ### Implementation 1  
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SR block** is implemented from a **2-bits register with load** and a **Combintional Shift right block**. The shift input is connected to the register's load input
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SR block** is implemented from a **2-bits register with load** and a **Combinational Shift right block**. The shift input is connected to the register's load input
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-04.png)  
 
@@ -664,7 +664,7 @@ The `reset` signal has the higest priority. When `reset` is `1`, the regiter is 
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SR-rst block** is implemented from a **2-bits registers with load and reset** and a **Combintional Shift right block**
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SR-rst block** is implemented from a **2-bits registers with load and reset** and a **Combinational Shift right block**
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-rst-03.png)  
 
@@ -740,7 +740,7 @@ The `load` signal has the higest priority. When `load` is `1`, the regiter is lo
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SR-ld block** is implemented from a **2-bits registers** a **Combintional Shift right block** and a **2-1 Mux** 
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SR-ld block** is implemented from a **2-bits registers** a **Combinational Shift right block** and a **2-1 Mux** 
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-03.png)  
 
@@ -849,7 +849,7 @@ This implementation shows clearly the signals priority: the high priority por th
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SR-ld block** is implemented from a **2-bits registers** a **Combintional Shift right block** and a **2-1 Mux** 
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SR-ld block** is implemented from a **2-bits registers** a **Combinational Shift right block** and a **2-1 Mux** 
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-rst-03.png)  
 
@@ -924,7 +924,7 @@ The code is generic for an N-bits System shift left register. The only differenc
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SL block** is implemented from a **2-bits system registers** and a **Combintional Shift left block**
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SL block** is implemented from a **2-bits system registers** and a **Combinational Shift left block**
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-03.png)  
 
@@ -985,7 +985,7 @@ The `reset` signal has the higest priority. When `reset` is `1`, the regiter is 
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SL-rst block** is implemented from a **2-bits system registers with reset** and a **Combintional Shift left block**
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SL-rst block** is implemented from a **2-bits system registers with reset** and a **Combinational Shift left block**
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-rst-03.png)  
 
@@ -1049,7 +1049,7 @@ It can be seen that `load` has the highest priority: it is the first condition c
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SL-rst block** is implemented from a **2-bits system registers** a **Combintional Shift left block** and a 2-bits **2-1 Mux**
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SL-rst block** is implemented from a **2-bits system registers** a **Combinational Shift left block** and a 2-bits **2-1 Mux**
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-ld-03.png)
 
@@ -1125,7 +1125,7 @@ It can be seen that `reset` has the highest priority: it is the first condition 
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SL-ld-rst block** is implemented from a **2-bits system registers with reset** a **Combintional Shift left block** and a 2-bits **2-1 Mux**
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SL-ld-rst block** is implemented from a **2-bits system registers with reset** a **Combinational Shift left block** and a 2-bits **2-1 Mux**
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-ld-rst-03.png)  
 
@@ -1195,7 +1195,7 @@ assign q = qi;
 
 ### Implementation 1  
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SL block** is implemented from a **2-bits register with load** and a **Combintional Shift left block**. The shift input is connected to the register's load input
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SL block** is implemented from a **2-bits register with load** and a **Combinational Shift left block**. The shift input is connected to the register's load input
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SL-04.png)  
 
@@ -1261,7 +1261,7 @@ The `reset` signal has the higest priority. When `reset` is `1`, the regiter is 
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SL-rst block** is implemented from a **2-bits registers with reset** and a **Combintional Shift left block**
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SL-rst block** is implemented from a **2-bits registers with reset** and a **Combinational Shift left block**
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SL-rst-03.png)  
 
@@ -1329,7 +1329,7 @@ The `load` signal has the higest priority. When `load` is `1`, the regiter is lo
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SL-ld block** is implemented from a **2-bits registers** a **Combintional Shift right block** and a **2-1 Mux** 
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SL-ld block** is implemented from a **2-bits registers** a **Combinational Shift right block** and a **2-1 Mux** 
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SL-ld-03.png)  
 
@@ -1403,7 +1403,7 @@ This implementation shows clearly the signals priority: the high priority por th
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SL-ld-rst block** is implemented from a **2-bits registers** a **Combintional Shift right block** and a **2-1 Mux** 
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SL-ld-rst block** is implemented from a **2-bits registers** a **Combinational Shift right block** and a **2-1 Mux** 
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SL-ld-rst-03.png)  
 
@@ -1487,7 +1487,7 @@ The code is generic for an N-bits System shift left right register. The only dif
 
 ### Implementation 1: System register and combinational shift and right blocks
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR block** is implemented from a **2-bits system registers**, a **Combintional Shift right block**, a **Combintional Shift left block** and a 2-bits 2-1 multiplexer
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR block** is implemented from a **2-bits system registers**, a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-03.png)  
 
@@ -1561,7 +1561,7 @@ The `reset` signal has the higest priority. When `reset` is `1`, the regiter is 
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-ld block** is implemented from a **2-bits system registers with load**, a **Combintional Shift right block**, a **Combintional Shift left block** and a 2-bits 2-1 multiplexer
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-ld block** is implemented from a **2-bits system registers with load**, a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-ld-03.png)  
 
@@ -1638,7 +1638,7 @@ It can be seen that `load` has the highest priority: it is the first condition c
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented from a **2-bits system registers**  a **Combintional Shift right block**, a **Combintional Shift left block** and a 2-bits 2-1 multiplexer
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented from a **2-bits system registers**  a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-03.png)
 
@@ -1732,7 +1732,7 @@ It can be seen that `reset` has the highest priority: it is the first condition 
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-ld-rst block** is implemented from a **2-bits system registers with load and reset**  a **Combintional Shift right block**, a **Combintional Shift left block** and a 2-bits 2-1 multiplexer
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-ld-rst block** is implemented from a **2-bits system registers with load and reset**  a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-ld-rst-03.png)  
 
@@ -1811,7 +1811,7 @@ assign q = qi;
 
 ### Implementation 1  
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SLR block** is implemented from a **2-bits register with load** a **Combintional Shift right block**, a **Combintional Shift left block** and a 2-bits 2-1 multiplexer
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SLR block** is implemented from a **2-bits register with load** a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-03.png)  
 
@@ -1889,7 +1889,7 @@ The `reset` signal has the higest priority. When `reset` is `1`, the regiter is 
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SLR-rst block** is implemented from a **2-bits registers with reset**  a **Combintional Shift right block**, a **Combintional Shift left block** and a 2-bits 2-1 multiplexer
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SLR-rst block** is implemented from a **2-bits registers with reset**  a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-rst-03.png)  
 
@@ -1967,7 +1967,7 @@ The `load` signal has the higest priority. When `load` is `1`, the regiter is lo
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SLR-ld block** is implemented from a **2-bits registers**  a **Combintional Shift right block**, a **Combintional Shift left block** and a 2-bits 2-1 multiplexer
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SLR-ld block** is implemented from a **2-bits registers**  a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-rst-03.png)  
 
@@ -2053,7 +2053,7 @@ This implementation shows clearly the signals priority: the high priority por th
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SLR-ld block** is implemented from a **2-bits registers** a **Combintional Shift right block**, a **Combintional Shift left block** and a 2-bits 2-1 multiplexer
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SLR-ld block** is implemented from a **2-bits registers** a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-ld-rst-03.png)  
 
