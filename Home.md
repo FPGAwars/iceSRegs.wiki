@@ -1077,7 +1077,7 @@ The **System Shift Left register** with **load** and **reset** (Sys-SL-ld-rst) w
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-ld-rst-01.svg) 
 
-The `reset` signal has the **highest priority**. Then the `load` signal and finally the shifting. The shifting is done on every clock cycle only done when `load` and `rst` are NOT active (0)
+The `reset` signal has the **highest priority**. Then the `load` signal and finally the shifting. The shifting is done on every clock cycle only when `load` and `rst` are NOT active (0)
 
 ### Verilog implementation
 
@@ -1125,7 +1125,7 @@ It can be seen that `reset` has the highest priority: it is the first condition 
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SL-ld-rst block** is implemented from a **2-bits system registers with reset** a **Combinational Shift left block** and a 2-bits **2-1 Mux**
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SL-ld-rst block** is implemented from a **2-bits system registers with reset**, a **Combinational Shift left block** and a 2-bits **2-1 Mux**
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SL-ld-rst-03.png)  
 
