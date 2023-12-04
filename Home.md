@@ -849,7 +849,7 @@ This implementation shows clearly the signals priority: the high priority por th
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SR-ld block** is implemented from a **2-bits registers** a **Combinational Shift right block** and a **2-1 Mux** 
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SR-ld block** is implemented from a **2-bits registers**, a **Combinational Shift right block** and a **2-1 Mux** 
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SR-ld-rst-03.png)  
 
