@@ -1640,7 +1640,7 @@ It can be seen that `load` has the highest priority: it is the first condition c
 
 This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-rst block** is implemented from a **2-bits system registers**,  a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
 
-![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-03.png)
+![](https://raw.githubusercontent.com/FPGAwars/iceSRegs/main/wiki/images/Sys-SLR-ld-03.png)
 
 The system register is all the time capturing data from its input. The **Mux** is in charge of selecting which data is going to be loaded: either the external data or the shifted value. This selection is controlled by the `load` signal. When it is 1, the Mux select the external data (`d` input). When it is 0, the shifted data (`sdata`) is used instead
 
