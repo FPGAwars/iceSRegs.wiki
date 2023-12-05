@@ -133,8 +133,8 @@ Find **information about collections** and **how to install** them on this link:
 
 ### Quick Download:
 
-* Download the **ZIP file** from the latest release (TODO)
-* ...or get the ZIP file with the **latest changes** from the main branch: iceRegs.zip (TODO)
+* Download the **ZIP file** from the [latest release](https://github.com/FPGAwars/iceSRegs/releases)  
+* ...or get the ZIP file with the **latest changes** from the main branch: [iceRegs.zip](https://github.com/FPGAwars/iceSRegs/archive/refs/heads/main.zip)  
 
 # Shift Registers
 
