@@ -2158,9 +2158,7 @@ This is the **Index** file:
 
 * **00-Index.ice**:
 
-TODO
-
-![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/index-01.png)
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/index-01.png)
 
 # Contributing to the collection
 
