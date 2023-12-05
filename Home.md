@@ -2126,7 +2126,7 @@ $ python3 generate-sys-sr.py
 
 This is the result:
 
-![](https://github.com/FPGAwars/iceRegs/blob/main/wiki/images/generation-01.png)  
+![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/generation-01.png)  
 
 If you need to modify the registers, open the corresponding template with Icestudio, edit the component (typically changing its verilog code) and save it
 
