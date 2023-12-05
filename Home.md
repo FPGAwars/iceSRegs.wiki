@@ -2069,5 +2069,10 @@ This is an implementation using only Icestudio blocks (no verilog code). The **2
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-ld-rst-04.png)
 
+# TestBenches
+
+The circuits used for testing all que components of this collection can be found on this collection:
+* [IceSRegs-TB](https://github.com/FPGAwars/iceSRegs-TB): Testbenches for the Shift Registers. It is intended for developers, not for final users
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
