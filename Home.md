@@ -1746,11 +1746,11 @@ More information about these blocks in the following links:
 
 ### Implementation 2
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-ld-rst block** is implemented connecting two [system DFFs with load and reset](https://github.com/FPGAwars/iceRegs/wiki#registers-with-reset-and-load-input) in cascade
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-ld-rst block** is implemented connecting two [system DFFs with reset](https://github.com/FPGAwars/iceRegs/wiki#registers-with-reset-and-load-input) in cascade
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-rst-04.png)
 
-The `load` and `reset` signals are connected directly to the `load` and `reset` input of the Systems DFFs. They can either load the value from their `si` input (when load is 0) or from their `d` input when `load` is 1
+The `reset` signal is connected directly to the `reset` input of the Systems DFFs. The `load` is connected to the 2-1 muxes select input, so that they can either load the external value (load=1) or the shifted one (load=0) 
 
 This implementation is **equivalent** to the other two previous implementations
 
