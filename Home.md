@@ -2142,8 +2142,6 @@ The collection can be translated to any language. Any translation is very welcom
 
 # Organization of the collection
 
-TODO
-
 The **Organization of this collections** is exactly the same than all the other collections. It consist of the following **folders**:
 
 * `blocks`: This is were the **icestudio blocks** are located, with all the elements of the collection, organized by subfolders
@@ -2153,11 +2151,14 @@ The **Organization of this collections** is exactly the same than all the other 
   * `block+icon`: Some of the **blocks in SVG**, for using them in your **documentations**. These are some examples:
 * `locale`: Folder with the English texts and their translation into other languages
 * `wiki`: Images used in this wiki
+* `Templates`: Generation scripts and Icetudio Templates
 
 
 This is the **Index** file:
 
 * **00-Index.ice**:
+
+TODO
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/index-01.png)
 
