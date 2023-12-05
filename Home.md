@@ -118,6 +118,7 @@
 * [Generation scripts](#generation-scripts)  
 * [Translations](#translations)  
 * [Organization of the collection](#organization-of-the-collection)  
+* [Contributing to the collection](#contributing-to-the-collection)  
 
 # Introduction
 
