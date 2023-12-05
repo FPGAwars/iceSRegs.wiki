@@ -2053,7 +2053,7 @@ This implementation shows clearly the signals priority: the high priority por th
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SLR-ld block** is implemented from a **2-bits registers** a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SLR-ld-rst block** is implemented from a **2-bits registers with reset**, a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-ld-rst-03.png)  
 
