@@ -116,6 +116,7 @@
     * [Implementation 2](#implementation-2-21)  
 * [TestBenches](#testbenches)  
 * [Generation scripts](#generation-scripts)  
+* [Translations](#translations)  
 
 # Introduction
 
