@@ -2075,5 +2075,61 @@ This is an implementation using only Icestudio blocks (no verilog code). The **2
 The circuits used for testing all que components of this collection can be found on this collection:
 * [IceSRegs-TB](https://github.com/FPGAwars/iceSRegs-TB): Testbenches for the Shift Registers. It is intended for developers, not for final users
 
+# Generation scripts
+
+All the component of this collection have been created from templates by **python scripts**
+Each family of shift registers has its on **Template** and **Generation script**:
+
+| Component: Shift Right registers                | Block identifier | Template                    | Python Script               |
+|-------------------------------------------------|------------------|-----------------------------|-----------------------------|
+| System shift right register                     | `Sys-SR`         | `Template-Sys-SR.ice`       | `generate-sys-sr.py`        |
+| System shift right register with reset          | `Sys-SR-rst`     | `Template-Sys-SR-rst.ice`   | `generate-sys-sr-rst.py`    |
+| System shift right register with load           | `Sys-SR-ld`      | `Template-Sys-SR-ld.ice`    | `generate-sys-sr-ld.py`     |
+| System shift right register with load and reset | `Sys-SR-ld-rst`  | `Template-Sys-SR-ld-rst.ice`| `generate-sys-sr-ld-rst.py` |
+| Shift right register                            | `SR`             | `Template-SR.ice`           | `generate-sr.py`            |
+| Shift right register with reset                 | `SR-rst`         | `Template-SR-rst.ice`       | `generate-sr-rst.py`        |
+| Shift right register with load                  | `SR-ld`          | `Template-SR-ld.ice`        | `generate-sr-ld.py`         |
+| Shift right register with load and reset        | `SR-ld-rst`      | `Template-SR-ld-rst.ice`    | `generate-sr-ld-rst.py`     |
+
+| Component: Shift Left registers                 | Block identifier | Template                    | Python Script               |
+|-------------------------------------------------|------------------|-----------------------------|-----------------------------|
+| System shift left register                      | `Sys-SL`         | `Template-Sys-SL.ice`       | `generate-sys-sl.py`        |
+| System shift left register with reset           | `Sys-SL-rst`     | `Template-Sys-SL-rst.ice`   | `generate-sys-sl-rst.py`    |
+| System shift left register with load            | `Sys-SL-ld`      | `Template-Sys-SL-ld.ice`    | `generate-sys-sl-ld.py`     |
+| System shift left register with load and reset  | `Sys-SL-ld-rst`  | `Template-Sys-SL-ld-rst.ice`| `generate-sys-sl-ld-rst.py` |
+| Shift left register                             | `SL`             | `Template-SL.ice`           | `generate-sl.py`            |
+| Shift left register with reset                  | `SL-rst`         | `Template-SL-rst.ice`       | `generate-sl-rst.py`        |
+| Shift left register with load                   | `SL-ld`          | `Template-SL-ld.ice`        | `generate-sl-ld.py`         |
+| Shift left register with load and reset         | `SL-ld-rst`      | `Template-SL-ld-rst.ice`    | `generate-sl-ld-rst.py`     |
+
+| Component: Shift Left Right registers                 | Block identifier  | Template                     | Python Script                |
+|-------------------------------------------------------|-------------------|------------------------------|------------------------------|
+| System shift left right register                      | `Sys-SLR`         | `Template-Sys-SLR.ice`       | `generate-sys-slr.py`        |
+| System shift left right register with reset           | `Sys-SLR-rst`     | `Template-Sys-SLR-rst.ice`   | `generate-sys-slr-rst.py`    |
+| System shift left right register with load            | `Sys-SLR-ld`      | `Template-Sys-SLR-ld.ice`    | `generate-sys-slr-ld.py`     |
+| System shift left right register with load and reset  | `Sys-SLR-ld-rst`  | `Template-Sys-SLR-ld-rst.ice`| `generate-sys-slr-ld-rst.py` |
+| Shift left right register                             | `SLR`             | `Template-SLR.ice`           | `generate-slr.py`            |
+| Shift left right register with reset                  | `SLR-rst`         | `Template-SLR-rst.ice`       | `generate-slr-rst.py`        |
+| Shift left right register with load                   | `SLR-ld`          | `Template-SLR-ld.ice`        | `generate-slr-ld.py`         |
+| Shift left right register with load and reset         | `SLR-ld-rst`      | `Template-SLR-ld-rst.ice`    | `generate-slr-ld-rst.py`     |
+
+
+In this example it is shown how the **System shift right registers** from **2** to **32 bits** are created from the template
+
+This is the command line that should be executed within the `Template` folder:
+
+```bash
+obijuan@Hoth:~/Develop/Icestudio-collections/iceSRegs/Templates
+$ python3 generate-sys-sr.py
+```
+
+This is the result:
+
+![](https://github.com/FPGAwars/iceRegs/blob/main/wiki/images/generation-01.png)  
+
+If you need to modify the registers, open the corresponding template with Icestudio, edit the component (typically changing its verilog code) and save it
+
+Then, you should generate the new registers with the corresponding script
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
