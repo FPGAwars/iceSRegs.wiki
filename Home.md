@@ -1889,7 +1889,7 @@ The `reset` signal has the highest priority. When `reset` is `1`, the register i
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SLR-rst block** is implemented from a **2-bits registers with reset**  a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits SLR-rst block** is implemented from a **2-bits registers with reset**,  a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/SLR-rst-03.png)  
 
