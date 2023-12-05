@@ -1732,7 +1732,7 @@ It can be seen that `reset` has the highest priority: it is the first condition 
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-ld-rst block** is implemented from a **2-bits system registers with load and reset**  a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-ld-rst block** is implemented from a **2-bits system registers with reset**,  a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-ld-rst-03.png)  
 
