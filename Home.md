@@ -117,6 +117,7 @@
 * [TestBenches](#testbenches)  
 * [Generation scripts](#generation-scripts)  
 * [Translations](#translations)  
+* [Organization of the collection](#organization-of-the-collection)  
 
 # Introduction
 
