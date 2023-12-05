@@ -1662,7 +1662,7 @@ This implementation is **equivalent** to the other two previous implementations
 
 ## System Shift Left Right Registers with load and reset (Sys-SLR-ld-rst)  
 
-The **System Shift Right register** with **load** and **reset** (Sys-SR-ld-rst) works exactly the same as the Sys-SR-ld: it shifts the register value one bit to the right on every clock cycle, and it loads the external values. In addition, it includes the **reset** input that set the register to its initial value 
+The **System Shift Left Right register** with **load** and **reset** (Sys-SLR-ld-rst) works exactly the same as the Sys-SLR-ld: it shifts the register value one bit to the left or right on every clock cycle, and it loads the external values. In addition, it includes the **reset** input that set the register to its initial value 
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-ld-rst-01.svg) 
 
