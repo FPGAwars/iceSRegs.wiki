@@ -1638,7 +1638,7 @@ It can be seen that `load` has the highest priority: it is the first condition c
 
 ### Implementation 1
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SR-rst block** is implemented from a **2-bits system registers**  a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-rst block** is implemented from a **2-bits system registers**,  a **Combinational Shift right block**, a **Combinational Shift left block** and a 2-bits 2-1 multiplexer
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SR-ld-03.png)
 
