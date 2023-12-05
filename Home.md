@@ -1652,11 +1652,11 @@ More information about these blocks in the following links:
 
 ### Implementation 2
 
-This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-ld block** is implemented connecting two [system DFFs with load](https://github.com/FPGAwars/iceRegs/wiki#registers-with-load-input) in cascade
+This is an implementation using only Icestudio blocks (no verilog code). The **2 bits Sys-SLR-ld block** is implemented connecting two [system DFFs](https://github.com/FPGAwars/iceRegs/wiki#registers-with-load-input) in cascade
 
 ![](https://github.com/FPGAwars/iceSRegs/blob/main/wiki/images/Sys-SLR-ld-04.png)
 
-The `load` signal is connected directly to the `load` input of the Systems DFFs. They can either load the value from their `si` input (when load is 0) or from their `d` input when `load` is 1
+The `load` signal is connected to sel input of the 2-1 Mux, so that the DFF can either load the external data (load=1) or shifted value (load=0)
 
 This implementation is **equivalent** to the other two previous implementations
 
