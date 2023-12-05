@@ -119,6 +119,7 @@
 * [Translations](#translations)  
 * [Organization of the collection](#organization-of-the-collection)  
 * [Contributing to the collection](#contributing-to-the-collection)  
+  * [Important!](#important)  
 
 # Introduction
 
@@ -2183,11 +2184,9 @@ These are the **steps to follow** for contributing:
 
 ## Important!
 
-TODO
-
 * **The main language is English**: Create all your blocks and examples in English (the English text should be inside de .ice files). Then translate it to your local language (if you like), following the instructions mentioned here: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language)  
 
-* The **iceRegs** collection is ONLY FOR REGISTERS. If you want to contribute with other type of blocks, do it in its corresponding collection (iceK, iceGates, iceRegs, iceCoders, iceFF...)
+* The **iceSRegs** collection is ONLY FOR SHIFT REGISTERS. If you want to contribute with other type of blocks, do it in its corresponding collection (iceK, iceGates, iceRegs, iceCoders, iceFF...)
 
 
 -------
